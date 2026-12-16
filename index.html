@@ -312,6 +312,37 @@ h1,h2,h3,p{margin:0}
 .compact .photo .frame-art:not(.lead-art){top:33%;translate:-50% -33%}
 .portrait .photo .frame-art.lead-art{width:max(100cqw,214cqh);height:max(100cqh,46.7cqw)}
 
+
+/* Title screen replay and full-viewport trailer */
+.press-head,.watch-trailer,.film-row,.cinema button:not([hidden]){display:flex;align-items:center}
+.press-head{gap:34px}
+.watch-trailer{gap:14px;height:62px;padding:0 24px;color:#ffe298;border:2px solid #ddb26caa;border-radius:40px;background:linear-gradient(#3b3040ec,#1b1a2ced);font-size:25px;letter-spacing:2px;box-shadow:inset 0 1px 7px #f6bd712d,0 4px 18px #03071544}
+.watch-trailer svg{color:#ffcc55;font-size:23px}
+.watch-trailer small{font:700 21px Arial;color:#f5dfc7;letter-spacing:.5px;border-left:1px solid #fff4;padding-left:14px}
+.watch-trailer:hover{transform:translateY(-2px);border-color:#ffda7d}
+.portrait .press-head .brand{display:none}
+.portrait .watch-trailer{height:70px;font-size:28px}
+.cinema{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;position:fixed;inset:0;z-index:3000;overflow:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);color:#fff;background:radial-gradient(ellipse at center,#15203a,#030714 77%);isolation:isolate}
+.cinema[open]{display:flex;flex-direction:column}
+.cinema::backdrop{background:#040917}
+.cinema [hidden]{display:none}
+.film-frame{flex:1;min-height:0;position:relative;display:grid;place-items:center}
+.film-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:pointer}
+.film-state,.film-go{position:relative;z-index:1;color:#fff2cb;font-size:clamp(15px,2vw,22px);font-weight:750;letter-spacing:1px;padding:13px 22px;background:#060b1cef;border:1px solid #7388a4;border-radius:32px;box-shadow:0 4px 24px #0008}
+.film-go{gap:12px;color:#ffda72;border-color:#ffda72}
+.film-row{flex:none;gap:clamp(10px,1.4vw,25px);padding:10px clamp(14px,2.8vw,60px) calc(10px + env(safe-area-inset-bottom));background:linear-gradient(90deg,#0b162b,#0b1425 57%,#1b192c);border-top:1px solid #2d3e57;font-size:clamp(14px,1.18vw,20px)}
+.film-row button{flex:none;min-height:40px;justify-content:center;gap:.48em;border-radius:28px;letter-spacing:.04em;white-space:nowrap}
+.film-row svg{font-size:1.16em}
+.film-pause{width:40px;color:#eef5ff;background:#24334d;border:1px solid #516785}
+.film-sound{color:#eaf3ff}
+.film-sound.silent{color:#ffdd84}
+.film-skip{background:linear-gradient(#ffec98,#ffbf42);box-shadow:inset 0 1px #fff4ce,0 2px #a64311;padding:0 1.18em;color:#381c09}
+.film-bar{flex:1;height:4px;background:#394663;border-radius:5px;overflow:hidden}
+.film-bar i{display:block;width:100%;height:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#fa354b,#ffcf52);transition:transform .24s linear}
+.film-time{color:#bcd0ee;font:700 .93em ui-monospace,monospace;font-variant-numeric:tabular-nums}
+@media(max-height:510px){.film-row{padding-block:4px max(4px,env(safe-area-inset-bottom))}.film-row button{min-height:36px}}
+@media(max-width:370px){.film-time{display:none}.film-row{padding-inline:9px;gap:8px}.film-skip{padding:0 .82em}}
+
 </style>
 </head>
 <body>
@@ -321,6 +352,8 @@ h1,h2,h3,p{margin:0}
   <div class="sr" id="live" aria-live="polite"></div>
 </div></div></div>
 <noscript>请在浏览器中启用 JavaScript 并重新打开。</noscript>
+
+
 <script>
 /* stories.js */
 window.STORIES = [
@@ -1641,6 +1674,7 @@ const icons={
  search:'<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6m-3-3h6"/>',
  check:'<path d="m4 12 5 5L21 5"/>',arrow:'<path d="m5 5 7 7-7 7m8-14 7 7-7 7"/>',
  play:'<path d="M6 3v18l14-9Z" fill="currentColor"/>',
+ pause:'<path d="M7 5v14M17 5v14" stroke-width="4"/>',
  close:'<path d="m5 5 14 14M5 19 19 5"/>',
  folder:'<path d="M3 19V4h7l3 3h8v4M3 20h16l3-10H6Z"/>',
  trophy:'<path d="M7 3h10v6a5 5 0 1 1-10 0ZM7 6H3q0 6 5 6m9-6h4q0 6-5 6m-4 2v6m-5 1h10"/>',
@@ -1690,7 +1724,8 @@ function home(){
  const cards=(n,cls='')=>`<div class="polaroid ${cls}">${picture(n)}${cls?'':`<i class="tape"></i>${stamp('独家爆料')}<div class="print-head"><span><b>#</b> ${STORIES[n].title}</span><small>FILE / ${num(n)}</small></div>`}</div>`
  view.innerHTML=`<section class="page menu">
  <div class="menu-back">${picture(hero)}</div>
- <header class="home-head"><div class="brand"><b>LIVE</b> 午夜娱乐快报</div>${tools()}</header>
+ <header class="home-head"><div class="press-head"><div class="brand"><b>LIVE</b> 午夜娱乐快报</div>
+ <button type="button" class="watch-trailer" data-a="trailer">${ic('play')}观看宣传片<small>00:30</small></button></div>${tools()}</header>
  <div class="scrap">${cards((hero+1)%20,'back')}${cards((hero+2)%20,'mid')}${cards(hero)}</div>
  <div class="menu-copy">${logo(1.5,false)}
  <div class="subline">今晚，又是谁的房子塌了？</div>
@@ -1950,7 +1985,161 @@ function toggleSound(){
  if(!data.mute){A.unlock();A.play('ping')}
  notify(data.mute?'声音已关闭':'声音已开启')
 }
+// The online build requests one orientation on demand. The offline build uses local Blob URLs.
+const reelKey='hs.pressroom.reel.v1'
+let reelOpen=false
+function reelSeen(){
+ try{if(localStorage.getItem(reelKey))return true}catch{}
+ try{return !!sessionStorage.getItem(reelKey)}catch{return false}
+}
+function rememberReel(){
+ try{localStorage.setItem(reelKey,'1')}catch{try{sessionStorage.setItem(reelKey,'1')}catch{}}
+}
+function openReel(intro){
+ if(reelOpen||mode!=='home'||modal)return
+ reelOpen=true
+ A.setEnabled(false)
+ const box=document.createElement('dialog')
+ box.className='cinema'
+ box.setAttribute('aria-label','热搜压下去！游戏宣传片')
+ box.innerHTML=`<div class="film-frame">
+   <div class="film-state" role="status">正在接入午夜娱乐快报…</div>
+   <button class="film-go" type="button" hidden>${ic('play')}点击播放</button>
+ </div>
+ <div class="film-row">
+   <button class="film-pause" type="button" aria-label="暂停">${ic('pause')}</button>
+   <button class="film-sound" type="button"></button>
+   <div class="film-bar" aria-hidden="true"><i></i></div>
+   <span class="film-time">00:00</span>
+   <button class="film-skip" type="button">${intro?'跳过片头':'返回菜单'}${ic('arrow')}</button>
+ </div>`
+ const find=s=>box.querySelector('.film-'+s)
+ const frame=find('frame'),message=find('state'),go=find('go'),pause=find('pause'),audio=find('sound'),skip=find('skip'),bar=find('bar').firstElementChild,elapsed=find('time')
+ const viewport=matchMedia('(orientation: portrait)')
+ let muted=intro||data.mute,closed=false,video=null,url='',timer,waiting=false,wanted=true,position=0,changing=false,resumeVisible=false
+ document.body.append(box)
+ const screen=$('#screen')
+ screen.inert=true
+ if(typeof box.showModal==='function')box.showModal()
+ else box.setAttribute('open','')
+ skip.focus({preventScroll:true})
+ function release(){
+  const old=video;video=null
+  if(old){old.pause();old.removeAttribute('src');old.load();old.remove()}
+  if(url){URL.revokeObjectURL(url);url=''}
+ }
+ function done(error=false){
+  if(closed)return
+  closed=true;clearTimeout(timer)
+  rememberReel()
+  viewport.removeEventListener('change',orient)
+  document.removeEventListener('visibilitychange',visibility)
+  window.removeEventListener('pagehide',hide)
+  release()
+  if(box.open&&box.close)box.close()
+  box.remove();screen.inert=false
+  reelOpen=false;A.setEnabled(!data.mute)
+  if(!intro)$('[data-a="trailer"]')?.focus({preventScroll:true})
+  if(error)notify('宣传片暂时无法播放，可直接开始游戏')
+ }
+ function showSound(){
+  audio.innerHTML=ic(muted?'muted':'audio')+(muted?'开启声音':'静音')
+  audio.classList.toggle('silent',muted)
+ }
+ function showPause(){
+  pause.innerHTML=ic(wanted?'pause':'play')
+  pause.setAttribute('aria-label',wanted?'暂停':'播放')
+  go.hidden=wanted
+ }
+ function status(loading){
+  clearTimeout(timer);waiting=loading;message.hidden=!waiting
+  if(loading&&!document.hidden)timer=setTimeout(()=>done(true),intro?9000:15000)
+ }
+ function start(){
+  if(closed)return
+  const movie=video
+  wanted=true;showPause()
+  if(movie.readyState<3)status(true)
+  const blocked=e=>{
+   if(movie!==video||!wanted||closed||e.name==='AbortError')return
+   if(e.name==='NotAllowedError'&&!muted){movie.muted=muted=true;showSound();start();return}
+   if(e.name==='NotAllowedError'){wanted=false;status(false);showPause();return}
+   done(true)
+  }
+  try{movie.play()?.catch(blocked)}catch(e){blocked(e)}
+ }
+ function stop(){
+  wanted=false;video.pause();showPause();status(false)
+ }
+ function toggle(){if(wanted)stop();else start()}
+ function tick(){
+  if(changing||!video)return
+  position=video.currentTime
+  bar.style.transform='scaleX('+Math.min(1,position/(video.duration||30))+')'
+  elapsed.textContent='00:'+pad(Math.floor(position))
+ }
+ function orient(){
+  if(closed)return
+  if(video&&!changing)position=video.currentTime
+  release()
+  const side=viewport.matches?'tall':'wide',embedded=document.getElementById('reel-'+side)
+  const movie=video=document.createElement('video')
+  movie.playsInline=true;movie.disablePictureInPicture=true
+  movie.setAttribute('playsinline','')
+  movie.setAttribute('webkit-playsinline','')
+  movie.muted=muted;movie.defaultMuted=muted;movie.preload='auto'
+  movie.setAttribute('aria-label','午夜娱乐快报')
+  const on=(event,fn)=>movie.addEventListener(event,e=>{if(!closed&&movie===video)fn(e)})
+  changing=true
+  on('loadedmetadata',()=>{
+    if(position>0)movie.currentTime=Math.min(position,Math.max(0,movie.duration-.05))
+    changing=false
+    if(!wanted)status(false)
+  })
+  on('timeupdate',tick)
+  on('playing',()=>{status(false);rememberReel()})
+  on('waiting',()=>{if(wanted&&!waiting)status(true)})
+  on('canplay',()=>{if(!wanted||!movie.paused)status(false)})
+  on('error',()=>done(true))
+  on('ended',()=>done())
+  on('click',toggle)
+  on('pause',()=>{if(!document.hidden&&wanted&&!movie.ended&&movie.paused&&!changing){wanted=false;showPause();status(false)}})
+  frame.prepend(movie)
+  if(wanted)status(true)
+  try{
+   if(embedded){
+    const bin=atob(embedded.textContent),bytes=new Uint8Array(bin.length)
+    for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i)
+    url=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}))
+   }
+   movie.src=url||'trailer-'+side+'.mp4'
+   if(wanted&&!document.hidden)start()
+   else if(wanted)resumeVisible=true
+  }catch{done(true)}
+ }
+ function visibility(){
+  if(document.hidden){resumeVisible=wanted;if(wanted)stop()}
+  else if(resumeVisible){resumeVisible=false;start()}
+ }
+ function hide(){done()}
+ pause.onclick=toggle;go.onclick=start;skip.onclick=()=>done()
+ audio.onclick=()=>{
+  video.muted=muted=!muted;showSound()
+  if(!wanted&&!muted)start()
+ }
+ box.addEventListener('cancel',e=>{e.preventDefault();done()})
+ box.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){e.preventDefault();done()}
+  if(e.code==='Space'&&!e.repeat&&e.target===box){e.preventDefault();toggle()}
+ })
+ viewport.addEventListener('change',orient)
+ document.addEventListener('visibilitychange',visibility)
+ window.addEventListener('pagehide',hide)
+ showSound();showPause();orient()
+}
+
 const actions={
+ trailer:()=>openReel(false),
  start:resume, home,library,stats,ends:endings,help,close,history,risk,fullscreen,sound:toggleSound,poster,download:()=>A.play('stamp'),
  dismiss:(_,ev)=>{if(ev.target.classList.contains('shade'))close()},
  motion:()=>{data.motion=!data.motion;layout();save();help()},
@@ -1967,13 +2156,14 @@ document.addEventListener('click',ev=>{
  const k=el.dataset.a
  if(k==='dismiss'&&ev.target!==el)return
  A.unlock()
- if(!['sound','play','hint','mark'].includes(k))A.play(k==='close'?'close':k==='library'||k==='help'||k==='ends'?'open':'tap')
+ if(!['sound','play','hint','mark','trailer'].includes(k))A.play(k==='close'?'close':k==='library'||k==='help'||k==='ends'?'open':'tap')
  actions[k]?.(+el.dataset.v,ev,el)
 })
 document.addEventListener('pointerover',e=>{
  if(e.pointerType==='mouse'&&e.target.closest('.choice:not(:disabled),.mini,.tile')&&!e.target.closest('button')?.contains(e.relatedTarget))A.play('hover')
 })
 document.addEventListener('keydown',e=>{
+ if(reelOpen)return
  if(busy||e.repeat||e.altKey||e.ctrlKey||e.metaKey)return
  A.unlock()
  if(e.key==='Escape'){
@@ -1992,6 +2182,7 @@ document.addEventListener('keydown',e=>{
  }else if(e.key==='Enter'&&!e.target.closest('button')){e.preventDefault();mode==='result'?actions.next():resume()}
 })
 A.setEnabled(!data.mute);home()
+if(!reelSeen() && data.motion && !navigator.connection?.saveData)openReel(true)
 })()
 
 </script>
