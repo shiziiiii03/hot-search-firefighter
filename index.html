@@ -343,6 +343,132 @@ h1,h2,h3,p{margin:0}
 @media(max-height:510px){.film-row{padding-block:4px max(4px,env(safe-area-inset-bottom))}.film-row button{min-height:36px}}
 @media(max-width:370px){.film-time{display:none}.film-row{padding-inline:9px;gap:8px}.film-skip{padding:0 .82em}}
 
+
+/* Language control always names the other language. */
+.tool.lang-toggle{display:flex;align-items:center;justify-content:center;gap:7px;width:100px;flex:none;letter-spacing:.2px;font:900 24px/1 Arial,system-ui,sans-serif;color:#ffdc84;border-color:#c6a86b;background:linear-gradient(155deg,#475576,#19233b 78%)}
+.lang-toggle svg{font-size:26px}.tools{flex:none}
+.portrait .tool.lang-toggle{width:112px;font-size:27px}
+.portrait .g-metrics .tools{gap:11px;margin-left:0}
+.portrait .g-metrics{gap:8px}
+.portrait .g-metrics .stat .num{font-size:31px}
+.portrait .watch-trailer{padding:0 18px;gap:10px}
+#stage:not(.portrait) .g-metrics{gap:10px}
+#stage:not(.portrait) .g-metrics .tools{gap:10px;margin-left:4px}
+#stage:not(.portrait) .g-metrics .stat .num{font-size:27px}
+#stage:not(.portrait) .top .wordmark .art{transform:scale(.78)}
+#stage:not(.portrait) .top .wordmark{left:47%;width:430px}
+.film-row .lang-toggle{height:auto;width:auto;box-shadow:none;font-size:1em;gap:.38em;padding:0 .85em;border-width:1px}
+.film-row .lang-toggle svg{font-size:1.1em}
+@media (max-width:540px){
+ .film-row{padding:7px 9px max(7px,env(safe-area-inset-bottom));gap:8px;font-size:14px}
+ .film-row .lang-toggle{padding:0 .55em}.film-row .film-skip{padding:0 .76em}
+ .film-time{display:none}.film-pause{width:36px}
+}
+@media(max-width:348px){.film-row .lang-toggle svg,.film-row .film-skip svg{display:none}}
+/* English masthead and readable English copy on the same logical game board. */
+html:lang(en) body{font-family:system-ui,Arial,sans-serif}
+.english-logo{position:relative;display:flex;width:calc(460px * var(--mark));height:calc(128px * var(--mark));flex-direction:column;align-items:center;justify-content:center;transform:skewX(-10deg) rotate(-3deg);font-family:"Arial Black",Arial,system-ui,sans-serif;line-height:.97;white-space:nowrap;letter-spacing:calc(-2px * var(--mark));filter:drop-shadow(0 4px 0 #460513) drop-shadow(0 0 12px #ff2b205e)}
+.english-logo:before{content:"";position:absolute;inset:10% -1% 9%;background:linear-gradient(110deg,#7a0c0d,#f4321b,#ae1025);clip-path:polygon(3% 22%,12% 29%,8% 0,33% 24%,87% 17%,96% 0,91% 35%,100% 21%,93% 86%,97% 99%,70% 93%,6% 94%,0 67%,6% 64%);z-index:-1}
+.english-logo b,.english-logo strong{font-weight:1000;paint-order:stroke fill;-webkit-text-stroke:calc(6px * var(--mark)) #300716;text-shadow:0 .058em 0 #9f1814,0 .095em 0 #260713}
+.english-logo b{font-size:calc(51px * var(--mark));color:#fff4ca;letter-spacing:calc(1px * var(--mark))}
+.english-logo strong{font-size:calc(54px * var(--mark));color:#ffce4c}
+:lang(en) .top .english-logo{--mark:.77!important}
+:lang(en) .portrait .top .wordmark{right:-69px;top:-30px}
+:lang(en) .portrait .top .english-logo{--mark:.78!important}
+:lang(en) .brand{letter-spacing:1px}
+:lang(en) .menu-copy .cta{letter-spacing:1.8px;font-size:42px}
+:lang(en) .watch-trailer{letter-spacing:0}
+:lang(en) .subline{font-size:31px;letter-spacing:.2px;margin-top:12px}
+:lang(en) .menu-meta{font-size:26px;letter-spacing:.35px}
+:lang(en) .mini{font-size:26px;gap:10px}
+:lang(en) .print-head{gap:10px;letter-spacing:-.25px}
+:lang(en) .print-head>span{flex:1;min-width:0}
+:lang(en) .print-head small{font-size:19px}
+:lang(en) .stamp{font-size:32px}
+:lang(en) .case{gap:16px}
+:lang(en) .return span{display:block;max-width:315px;white-space:nowrap}
+:lang(en) .case .return{font-size:29px;min-width:0;letter-spacing:-.25px}
+:lang(en) .round{font-size:24px;gap:9px}
+:lang(en) .portrait .return span{max-width:316px}
+:lang(en) .portrait .top .round{font-size:23px}
+:lang(en) .headline{gap:10px}
+:lang(en) .breaking{font-size:23px;padding:6px 9px;letter-spacing:0}
+:lang(en) .headline strong{min-width:0;font-size:40px;letter-spacing:-.72px}
+:lang(en) .lead,:lang(en) .lead.long{font-size:25.5px;padding:3px 6px 10px;line-height:1.22;letter-spacing:-.18px;font-weight:640}
+:lang(en) .compact .lead.long{font-size:24px;padding-bottom:7px}
+:lang(en) .bubble,:lang(en) .bubble.long,:lang(en) .bubble.tight{font-size:22px;flex:1;min-width:0;gap:9px;padding-right:10px}
+:lang(en) .bubble span{flex:1;min-width:0;line-height:1.25;letter-spacing:-.2px;overflow:visible}
+:lang(en) .boost{font-size:21px}
+:lang(en) .hot-label{font-size:34px}
+:lang(en) .hot-label small.num{font-size:26px}
+:lang(en) .target{white-space:nowrap;font-size:26px;gap:9px}
+:lang(en) .target .change{min-width:0}
+:lang(en) .tagline{gap:11px;letter-spacing:-.35px;font-size:26px}
+:lang(en) .tagline>span:first-of-type{min-width:0}
+:lang(en) .tagline>b{font-size:17px;padding:3px 5px;letter-spacing:.1px}
+:lang(en) .choice-title{font-size:37px;letter-spacing:-.6px;white-space:nowrap}
+/* Labels on the paper and video props use the sprite’s own coordinate space. */
+:lang(en) .prop .cut:after{position:absolute;display:grid;place-items:center;font:900 16px/1 Arial,sans-serif;letter-spacing:.3px;border-radius:5px}
+:lang(en) .c0 .prop .cut:after{content:"PRESS";color:#202438;background:#f4f4f5;left:55px;top:27px;width:67px;height:28px;transform:rotate(-6deg)}
+:lang(en) .c2 .prop .cut:after{content:"▶ LIVE";color:white;background:#f81d32;left:58px;top:32px;width:60px;height:23px;transform:rotate(8deg)}
+:lang(en) .desc,:lang(en) .desc.small{font-size:23px;min-height:0;line-height:1.17;letter-spacing:-.24px}
+:lang(en) .money{font-size:29px}
+:lang(en) .risk{font-size:22px;gap:8px}
+:lang(en) .choice:disabled .risk{font-size:21px}
+:lang(en) .compact .choice-title{font-size:34px}
+:lang(en) .compact .desc{font-size:22px}
+:lang(en) .portrait .choice-copy{grid-template-columns:minmax(0,1fr) max-content;grid-template-rows:46% 54%;gap:0 12px}
+:lang(en) .portrait .cost{gap:12px}
+:lang(en) .portrait .money .art{display:none}
+:lang(en) .portrait .desc{font-size:26px;line-height:1.15;align-self:center}
+:lang(en) .portrait .choice-title{font-size:35px;min-width:0}
+:lang(en) .portrait .risk{font-size:23px}
+:lang(en) .portrait .photo-action{font-size:24px}
+:lang(en) .portrait .stamp{font-size:28px}
+:lang(en) .wh h2{font-size:32px;letter-spacing:0}
+:lang(en) .portrait .wh h2{font-size:30px}
+:lang(en) .tile strong{font-size:25px;line-height:1.23}
+:lang(en) .tile small{font-size:20px;line-height:1.27;margin-top:6px}
+:lang(en) .portrait .tile strong{font-size:28px}
+:lang(en) .portrait .tile small{font-size:24px}
+:lang(en) .badge strong{font-size:27px}
+:lang(en) .hist .row{font-size:25px}
+:lang(en) .manual p{font-size:25px;line-height:1.37}
+:lang(en) #stage:not(.portrait) .manual p{padding-left:168px}
+:lang(en) .help .actionrow button{font-size:25px;padding-inline:21px}
+:lang(en) .riskline{font-size:23px;gap:12px}
+:lang(en) .riskline b{max-width:250px}
+:lang(en) .portrait .wc .riskline{grid-template-columns:repeat(4,1fr);font-size:23px;gap:8px}
+:lang(en) .portrait .wc .riskline b{grid-area:1/1/2/-1;max-width:none;font-size:26px}
+:lang(en) .portrait .wc .riskline span{display:block}
+:lang(en) .clues h3{font-size:32px;line-height:1.18}
+:lang(en) .clues p{font-size:24px;line-height:1.35}
+:lang(en) .clues .note{font-size:22px;line-height:1.35}
+:lang(en) .portrait .clues p,:lang(en) .portrait .clues .note{font-size:28px}
+:lang(en) .clue-actions button{font-size:23px;padding-inline:14px}
+:lang(en) .popscore{width:max-content;max-width:90%}
+:lang(en) .popscore span{font-size:29px}
+:lang(en) .popscore small{white-space:nowrap;font-size:25px}
+:lang(en) .report{padding:12px 12px 11px 30px;min-width:0}
+:lang(en) .report .eyebrow{font-size:20px;letter-spacing:.15px}
+:lang(en) .report h1{font-size:56px;margin:9px 0 15px;white-space:nowrap;letter-spacing:-1px}
+:lang(en) .story{font-size:27px;line-height:1.32}
+:lang(en) .answer{font-size:24px;line-height:1.36;margin:16px 0}
+:lang(en) .summary{justify-content:space-between;gap:14px}
+:lang(en) .result-btns button{font-size:30px;min-width:0;padding-inline:38px}
+:lang(en) .compact .report h1{font-size:49px;margin:6px 0}
+:lang(en) .compact .story{font-size:25px}
+:lang(en) .compact .answer{font-size:22px;margin:12px 0}
+:lang(en) .portrait .report{padding:20px 18px 0}
+:lang(en) .portrait .result-img{height:clamp(317px,calc(var(--h) * .228),410px)}
+:lang(en) .portrait .story{font-size:28px}
+:lang(en) .portrait .answer{font-size:25px}
+:lang(en) .portrait .result-btns button{padding:8px 14px}
+:lang(en) .portrait .report .eyebrow{font-size:19px}
+@supports not (width:1cqw){
+ .frame-art,.frame-art.lead-art{width:100%;height:100%;top:0;left:0;translate:none}
+}
+
 </style>
 </head>
 <body>
@@ -352,6 +478,8 @@ h1,h2,h3,p{margin:0}
   <div class="sr" id="live" aria-live="polite"></div>
 </div></div></div>
 <noscript>请在浏览器中启用 JavaScript 并重新打开。</noscript>
+
+
 
 
 <script>
@@ -1117,6 +1245,1114 @@ window.AFTER = [
 
 ;
 
+/* stories-en.js */
+window.STORIES_EN = [
+  {
+    "name": "Midnight Date", "star": "Su Tang", "role": "Screen Sweetheart",
+    "title": "Su Tang Caught on a Secret Date",
+    "lead": "The paparazzi have one more clip. It drops in ten minutes.",
+    "tags": ["Su Tang’s Secret Date","Who’s in the Back Seat?","Her Team Stays Silent"],
+    "chat": ["Is that a guy in the back?","PR’s pulling an all-nighter"],
+    "clue": "Su Tang clutches a thick brown envelope. That black cap in the back seat? The producer wore it on day one of filming.",
+    "truth": "She cornered the producer for four hours and got 20% of her fee. The envelope holds an IOU for the other 80%.",
+    "options": [
+      ["Joint Statement","Post a group shot from the crew dinner.","The director reposts it. “How come I wasn’t invited to my own crew dinner?”"],
+      ["Change the Subject","Leak a rival star’s big secret.","Her rival confirms a romance and hopes Su Tang goes public soon too. Both fan clubs start editing wedding photos."],
+      ["Go Live","She promises just three sentences. Trust her?","“Yes, we’re talking. We talked for four hours.” Su Tang looks down and starts leafing through paperwork."]
+    ],
+    "twist": "The rest of the audio leaks. A man offers “20% up front.” The chat starts calculating the bride price.",
+    "finish": "Su Tang posts her IOU. The whole crew replies with theirs. By morning, the producer has paid everyone in full.",
+    "fail": "Su Tang’s date hits No. 1. The producer sends her a bill for his cameo.",
+    "id": 0
+  },
+  {
+    "name": "Mic Drop", "star": "Gu Xingye", "role": "Pop Idol",
+    "title": "Mic Hits Floor, Gu Hits High Note",
+    "lead": "Gu Xingye drops the mic as he takes his award. The chorus keeps soaring.",
+    "tags": ["Gu Xingye Lip Sync Scandal","Who Hit That High Note?","Mic Goes Solo"],
+    "chat": ["That note is WAY too steady","Did someone yell “Mom”?"],
+    "clue": "Both hands are on the trophy. Listen closely at the end of that high note and you’ll hear “Mom, I’m on TV!”",
+    "truth": "The sound crew turned on the crowd mics by mistake. A music teacher and the graduates of Class 3 belted out the chorus from the front row.",
+    "options": [
+      ["Isolate the Vocals","Release the raw audio from the show.","A voice on the track calls out “Class 3, all rise!” Fans are convinced he hired an entire choir."],
+      ["Find the Singer","Offer a reward for the mystery vocalist.","Four hundred people claim the high note overnight. The youngest sends in a baby tooth as proof."],
+      ["Prove It Live","Have him hit that note again on the spot.","Gu Xingye takes a deep breath. He’s just about to hit the high note when the crowd comes in half a beat early."]
+    ],
+    "twist": "The teacher from Class 3 sends in a seating chart. Every name in the front row is circled in red.",
+    "finish": "A fan video lands Class 3 the opening number at the school gala. Gu Xingye gets to lead the applause.",
+    "fail": "“Hands-Free Lip Sync” hits No. 1. The venue starts selling separate tickets to see his mic.",
+    "id": 1
+  },
+  {
+    "name": "The Shrinking Bag", "star": "Qiao Baiwan", "role": "Livestream Queen",
+    "title": "¥10,000 Handbag Arrives as Coin Purse",
+    "lead": "Qiao models a full-size bag on stream. Fans get one that barely fits earbuds.",
+    "tags": ["Qiao’s Shrinking Bags","What Fits in That Bag?","Replay Suddenly Gone"],
+    "chat": ["It fits my bank balance","That tail just moved!"],
+    "clue": "A ginger tail sticks out of the big bag. The tiny handles won’t fit over a shoulder, but they’d clip right onto a collar.",
+    "truth": "The matching bags for pets and owners ship separately. The warehouse cat had six kittens in a big bag. Batch two ships when she moves out.",
+    "options": [
+      ["Audit the Orders","Check for missing items. Pay refunds up front.","Support sends out a second tracking number. The only update so far is “Awaiting pickup.”"],
+      ["Unboxing Challenge","Ask buyers what fits in the tiny bag.","The top comment shows a refund form folded eight times. Half of it still sticks out."],
+      ["Catwalk Test","Get Boss Ginger to model the bag herself.","Boss Ginger wears the little bag right back into the big one. Off camera, someone yells, “Don’t ship that one yet!”"]
+    ],
+    "twist": "A live feed from the warehouse shows a whole row of big bags, each marked “Wait for cat to leave.”",
+    "finish": "The big bags finally arrive. Boss Ginger quits modeling, citing stiff competition from customer photos.",
+    "fail": "Ten thousand buyers demand refunds. The platform moves Qiao’s shop to the dollhouse section.",
+    "id": 2
+  },
+  {
+    "name": "Seeing Double", "star": "Zhou Dayong", "role": "Veteran Actor",
+    "title": "Zhou Naps Beside His Own Double",
+    "lead": "The camera cuts to Zhou Dayong in the crowd. Next to him sits Zhou Dayong.",
+    "tags": ["Zhou Sends a Double","Who’s Napping for Whom?","No Blinking in Row Two"],
+    "chat": ["One sleeps, one stands guard","Do they get two gift bags?"],
+    "clue": "His neighbor’s eyes are wide open. His forehead gleams. The crew says he hasn’t blinked in four hours and needs his own AC.",
+    "truth": "Zhou came to unveil his new wax figure. Four hours into the delay, the real Zhou nodded off. The wax one remained a consummate professional.",
+    "options": [
+      ["Check the Seats","Post the invitations and seating chart.","The names on the seating chart read “Zhou Dayong” and “Zhou Dayong (fragile).”"],
+      ["Run a Poll","Let viewers vote on which Zhou is real.","The sleeping Zhou gets just 7% of the vote. Even his wife picked the other one."],
+      ["Wake Them Up","Ask the host to offer both men the mic.","Three times, the host asks the wide-eyed Zhou when his next film opens. The guy asleep beside him finally answers for him."]
+    ],
+    "twist": "A stagehand in white gloves runs over and begs the camera crew to turn down the heat on those lights.",
+    "finish": "The wax museum gets a new poster overnight. The real Zhou lands a mattress deal in his sleep.",
+    "fail": "The double scandal hits No. 1. Sponsors ask to renew with the one who sits up straighter.",
+    "id": 3
+  },
+  {
+    "name": "Red Carpet Egg", "star": "Lin Wanyi", "role": "Pop Diva",
+    "title": "Diva Glares, Shuts Down Red Carpet Feed",
+    "lead": "Lin shoots a rookie a death stare, then orders the cameras off.",
+    "tags": ["Lin Wanyi’s Death Stare","Who Stepped on Her Gown?","Red Carpet Fried Egg"],
+    "chat": ["That dress costs how much?!","That yolk looks runny"],
+    "clue": "The fried egg on her train has a perfect yolk. A red shoe sticker is stuck beside it. A little kid is next on the runway.",
+    "truth": "Two cartoon shoe grips fell off the last model. Lin feared the child might slip. She glared at the director rushing the kid onto the carpet.",
+    "options": [
+      ["Go Wide","Show who she was really glaring at.","Seven people in the wide shot bow in apology at once. Viewers try to work out who trained them."],
+      ["Lost and Found","Offer a reward for the owner of the egg.","Three breakfast chains pitch collaborations. The designer of the gown sends an email in ALL CAPS."],
+      ["Taste Test","Hold up the egg. Who dares take a bite?","The host actually leans in. Lin slaps the egg onto the sole of his shoe."]
+    ],
+    "twist": "The rookie posts “Thanks for shielding me!” From the cameras? From an accident? No further details.",
+    "finish": "Everyone takes a bow in nonslip slippers. Lin’s fried egg grips sell out overnight.",
+    "fail": "Red carpet bullying hits No. 1. A diner renames its two-egg special “Avoid Eye Contact.”",
+    "id": 4
+  },
+  {
+    "name": "Hot Mic", "star": "Su Tang", "role": "Screen Sweetheart",
+    "title": "Su Tang Trashes Sponsor in Leaked Tape",
+    "lead": "A voice on the recording snaps, “One more take and he’s fired!”",
+    "tags": ["Su Tang Slams Sponsor","How Long Till She’s Fired?","Wings on the Recording"],
+    "chat": ["My new workday alarm","Did she snap with her mouth?"],
+    "clue": "A gray parrot perches by the studio mic. Just before and after the outburst, you can hear a sunflower seed crack.",
+    "truth": "The studio parrot picked up the sponsor’s favorite threat. Su Tang was on the phone begging the boss to come get his bird.",
+    "options": [
+      ["Voice Analysis","Ask an expert to match the two voices.","The expert says the voice doesn’t sound human. The sponsor immediately wants to know who used a voice changer."],
+      ["Show the Outtakes","Post the studio security footage.","Su Tang points at the sponsor’s chair and yells, “Shut up!” Everyone else in the room cracks up."],
+      ["Face the Boss","Get the voice and the boss on a call.","“Who taught you to say that?” asks the boss. The other end repeats the question in his exact voice."]
+    ],
+    "twist": "Twelve more clips leak. In the last one, the voice calls the boss by his childhood nickname and demands sunflower seeds.",
+    "finish": "The boss owns up to the bird and the line. Su Tang’s new contract bans birds from the studio.",
+    "fail": "The rant hits No. 1. The parrot learns the studio’s entire apology by heart.",
+    "id": 5
+  },
+  {
+    "name": "One-Star Review", "star": "Shen Yanzhi", "role": "Aloof Film Star",
+    "title": "Shen Trashes Own Film on Main Account",
+    "lead": "Shen Yanzhi gives his own movie one star. His verdict? “Too few dinosaurs.”",
+    "tags": ["Shen Forgot to Switch","Star Says Skip My Movie","Who’s Review Bombing?"],
+    "chat": ["Dinos in a spy thriller?","My nephew feels so seen"],
+    "clue": "A little red dinosaur stands between his phones. The theater gave them out at the weekend family screening.",
+    "truth": "The theater swapped two review QR codes. Shen took his nephew to a dinosaur movie and left an honest review for the spy thriller next door.",
+    "options": [
+      ["Check the Stubs","Ask the theater to verify his tickets.","His name turns up on the lists for both the spy thriller and the family movie. Same showtime."],
+      ["Read the Reviews","See what other viewers thought.","Three hundred five-star reviews praise the leading man’s incredibly lifelike tail."],
+      ["Dino Cut","Drop a dino trailer voiced by Shen.","The trailer gets more views than the movie. The director wants to know who replaced his villain with a T. rex."]
+    ],
+    "twist": "A bad review lands on the kids’ movie too. “Way too many subplots. My kid couldn’t tell who the mole was.”",
+    "finish": "The theater fixes the codes. Shen records the first-ever dinosaur commentary track for a spy thriller.",
+    "fail": "“Star Says Skip It” hits No. 1. The studio prints his review on the refund policy.",
+    "id": 6
+  },
+  {
+    "name": "Roses in the Rain", "star": "Gu Xingye", "role": "Pop Idol",
+    "title": "Gu’s Two-Hour Wait in the Rain",
+    "lead": "Gu just sang “Long Live the Single Life.” Now he’s at someone’s door with roses.",
+    "tags": ["Gu Xingye in Love?","101 Red Roses","Why the Scooter?"],
+    "chat": ["His pants are soaked","More flowers in that box?"],
+    "clue": "Gu crouches beside a delivery box. The florist knows that bouquet. There’s a four-digit pickup code on the back of the card.",
+    "truth": "Gu was delivering proposal roses for an injured backup dancer. They mixed up two apartment complexes with the same name. Both got soaked.",
+    "options": [
+      ["Verify the Order","Ask the florist for a redacted receipt.","The buyer’s last name is indeed Gu. The order note reads “This time it HAS to work.”"],
+      ["Find the Recipient","Ask local fans to help deliver the roses.","Seventeen people claim the flowers. Guards at two different complexes swear they’ve seen the groom."],
+      ["Call Out to Him","Have Gu call the groom’s name at full volume.","“Qiang! I’ve waited two hours for you!” Every light in the building comes on."]
+    ],
+    "twist": "The call finally goes through. It’s raining on both ends. In perfect unison, the men ask, “Which building are you at?”",
+    "finish": "The dancer gets a yes. Gu gets a five-star review. “Very handsome. So-so sense of direction.”",
+    "fail": "The long wait hits No. 1. Even his GPS chimes in. “Recalculating your love life.”",
+    "id": 7
+  },
+  {
+    "name": "Chicken to Go", "star": "Lin Wanyi", "role": "Pop Diva",
+    "title": "Diva Bags a Whole Roast Chicken",
+    "lead": "Dinner starts at the charity gala. The head table’s chicken vanishes.",
+    "tags": ["Diva Swipes Main Course","How Many Chickens per Bag?","Who’s Still Hungry?"],
+    "chat": ["Is that a clutch or a cluck?","She even brought a liner"],
+    "clue": "Her handbag already has a clear liner. The auction catalog shows an identical chicken, only much smaller.",
+    "truth": "The chicken is a bag charm Lin won at auction. As she tried to clip it on, she realized the catalog had mixed up millimeters and centimeters.",
+    "options": [
+      ["Check the Lots","Publish her winning bids from the gala.","The receipt says “One golden chicken.” For that price she could have bought a whole chicken restaurant."],
+      ["Kitchen Headcount","Ask the chef to count the main courses.","The chef confirms every bird is present and accounted for. Then he finds an extra one."],
+      ["Open the Bag","Ask Lin to pull out the chicken.","She unzips the chicken down the back and fishes out her car keys."]
+    ],
+    "twist": "The auctioneer issues a correction. “Actual size is ten times that listed.” The guest who bought the diamond ring stands up.",
+    "finish": "Lin wears the roast chicken for her encore. The charity adds 200 mini drumsticks to the auction.",
+    "fail": "The chicken heist hits No. 1. At the next gala, Lin gets a seat at the buffet.",
+    "id": 8
+  },
+  {
+    "name": "Spilled Milk", "star": "Qiao Baiwan", "role": "Livestream Queen",
+    "title": "Milk Spokeswoman Caught With Rival Brand",
+    "lead": "The feed stays live. A rival carton peeks out from behind the coffee machine.",
+    "tags": ["Qiao’s Milk Scandal","Whose Milk Is It?","Mysterious Blue Carton"],
+    "chat": ["The director’s hand is shaky","Why just a saucer?"],
+    "clue": "She skips the coffee mug and pours milk into a shallow saucer. The sound tech keeps picking up purring under the table.",
+    "truth": "The blue carton is milk for cats. Qiao measured out Ginger’s midnight snack. Now the sponsor wants exclusive rights to pet milk, too.",
+    "options": [
+      ["Show the Receipts","Publish the studio’s shopping list.","They bought three full cases of the blue cartons. The only name on the shipping label is “Ginger.”"],
+      ["Blind Taste Test","Bring the actual milk drinker on camera.","An assistant chases the guest halfway across the studio with a saucer. The taste tester refuses to clock in."],
+      ["Call the Sponsor","Show the boss the blue carton on video.","The boss studies the carton in silence for ten seconds. “Does this customer have an agent?”"]
+    ],
+    "twist": "Another order comes in during the stream. The note says “Please, no more chicken flavor for her this month.”",
+    "finish": "Boss Ginger lands an exclusive pet milk deal. Her very first paycheck tops Qiao’s.",
+    "fail": "The rival brand scandal hits No. 1. Qiao loses her contract. The cat keeps all three cases of milk.",
+    "id": 9
+  },
+  {
+    "name": "Royal Smackdown", "star": "Zhou Dayong", "role": "Veteran Actor",
+    "title": "Zhou Slaps Young Emperor on Set",
+    "lead": "A folding fan grazes the lead actor’s face. The director yells “Cut!” three times.",
+    "tags": ["Zhou Lashes Out on Set","Rookie Flees, Hides Face","No Court Today"],
+    "chat": ["Was that in the script?","Is his crown moving?"],
+    "clue": "The fan points at the gold crown. Look closer at that little black-and-gold bead. It has two pairs of wings.",
+    "truth": "The rookie is allergic to bee stings. Zhou fanned a bee out of his crown. The director stopped filming to remove the syrup-coated props.",
+    "options": [
+      ["Check the Replay","Sync three slow-motion camera angles.","Slow motion shows the young actor yelling “Help!” just before the fan swings at him."],
+      ["Ask the Rookie","Have him tell fans he’s okay.","The rookie posts “Nice hit, sir!” His agent begs him to hurry up and post the rest of that sentence."],
+      ["Reenact the Scene","Have both actors go through it again.","The crown goes on. Both stars duck and bolt. The camera operator chases them all the way to the palace kitchen."]
+    ],
+    "twist": "The sound tech turns up the background noise. The same buzzing hovers over every head in the imperial court.",
+    "finish": "The crew ditches the syrup. The emperor writes Zhou a personal citation. “Loyal defender of the crown. Excellent fan technique.”",
+    "fail": "Bullying on set hits No. 1. The crew cuts every fan scene from the entire season overnight.",
+    "id": 10
+  },
+  {
+    "name": "Runaway Bride", "star": "Su Tang", "role": "Screen Sweetheart",
+    "title": "Su Tang Bolts in a Wedding Dress",
+    "lead": "The bride hikes up her skirt and sprints away. The guests give chase.",
+    "tags": ["Su Tang Runs Away","Groom Still at the Altar","Gown and Running Shoes"],
+    "chat": ["She ran varsity for sure","Is he timing her?"],
+    "clue": "Running shoes peek out under the dress. She grips a short red baton. The guests behind her look happier than whoever caught the bouquet.",
+    "truth": "The bride sprained her ankle. Su Tang ran the last leg of the wedding relay for her. The groom timed it. The bride waited at the finish.",
+    "options": [
+      ["Check the Invite","Ask the planner who’s getting married.","The planner sends the schedule. Su Tang appears only under “Team Bride,” and her role is blacked out."],
+      ["Ask the Bridesmaids","Post the chase from their point of view.","A bridesmaid shouts, “She stole a head start!” All anyone hears is “She stole.”"],
+      ["Post the Route","Share the run from her fitness tracker.","Her GPS shows three full laps around the wedding venue. She ends up exactly where she started."]
+    ],
+    "twist": "The groom finally posts his footage. Every 400 meters, he taps the stopwatch.",
+    "finish": "The newlyweds finish the race. Su Tang’s time in the 1,200-meter bridal sprint lands her a running shoe deal.",
+    "fail": "The runaway bride hits No. 1. The bridal shop renames the gown “Still Time to Change Your Mind.”",
+    "id": 11
+  },
+  {
+    "name": "Bear Alarm", "star": "Gu Xingye", "role": "Pop Idol",
+    "title": "Gu Rejects Fan’s Gift to Her Face",
+    "lead": "A fan offers Gu Xingye a giant teddy bear. He rolls back two meters in his chair.",
+    "tags": ["Gu Xingye Snubs Fan","Signing Goes Silent","Why Is the Bear Ringing?"],
+    "chat": ["Smoothest chair slide ever","I wake up to that sound"],
+    "clue": "The alarm clock on the bear’s belly reads seven thirty. That’s exactly when Gu has to show up for dance practice.",
+    "truth": "The fan is his dance teacher. She put his own wake-up call inside the bear. Seven times, his voice yelled, “Snooze and you’re old news!”",
+    "options": [
+      ["Ask the Fan","Get permission to share what she said.","“He owes me seven.” That’s all she says before rushing off to teach her next class."],
+      ["Clean Up the Audio","Play the sound from the bear on its own.","The bear speaks in Gu’s own voice. Fans wonder if he moonlights as a voice actor."],
+      ["Hug It Out","Get Gu to pose for a photo with the bear.","He reaches out. The bear goes off again. Gu drops into a backbend and performs his whole morning routine without missing a beat."]
+    ],
+    "twist": "Photos of six more identical bears pop up in the dance group chat. Every alarm is set for seven thirty in the morning.",
+    "finish": "Overnight, the entire troupe stops showing up late. Gu pays a small fortune to buy back his own wake-up call.",
+    "fail": "The snub hits No. 1. Fans change the alarm to “Get up and apologize!”",
+    "id": 12
+  },
+  {
+    "name": "Top Billing", "star": "Shen Yanzhi", "role": "Aloof Film Star",
+    "title": "Shen Tears Co-Star’s Name in Half",
+    "lead": "The press launch barely starts before his co-star’s name rips down the middle.",
+    "tags": ["Shen Rips Into Co-Star","Who Gets Top Billing?","Who Needs Scissors?"],
+    "chat": ["A literal split billing","That wheel is stuck"],
+    "clue": "Gold vines are tangled in the cart wheel. A stagehand says the names are on the front of the banner. The vines are on the back.",
+    "truth": "A cart snagged the banner. Shen grabbed one end to keep the backdrop from toppling. The fabric tore right through his co-star’s name.",
+    "options": [
+      ["Show the Contract","Publish the billing order both men signed.","The contract calls for equal font sizes. Fans get out rulers and find half a letter missing from his co-star’s name."],
+      ["Ask His Co-Star","Invite the other lead to respond.","His co-star posts “He’s the reason I’m NOT dead.” Someone edits out the word “NOT.”"],
+      ["Rip It Again","This time, let Shen tear his own name.","Shen barely finishes tearing his name when the whole wall behind him lurches forward half a meter."]
+    ],
+    "twist": "The photographer sends a wide shot. Every actor is standing still, but the backdrop is chasing the cart.",
+    "finish": "The two stars get a joint commendation. Top billing goes to the guy who fixed the cart.",
+    "fail": "The clip hits No. 1. The studio replaces the cast list with a rolling lottery for top billing.",
+    "id": 13
+  },
+  {
+    "name": "Nine Stray Notes", "star": "Lin Wanyi", "role": "Pop Diva",
+    "title": "Hands Off the Keys, Piano Still Playing",
+    "lead": "Nine odd notes sneak into Lin’s solo. On camera, she’s covering her ears.",
+    "tags": ["Lin Fakes Piano Solo?","Who Played Nine More Notes?","Shadow on the Black Keys"],
+    "chat": ["Now THAT’S free jazz","Last one sounded like a meow"],
+    "clue": "There’s a four-legged guest on the keys. The usher says it’s never been in the orchestra pit but knows every mouse hole backstage.",
+    "truth": "The theater’s resident mouser came out from behind the piano lid, walked across nine notes and sat squarely on the sustain pedal.",
+    "options": [
+      ["Check the Notes","Release the piano’s automatic key log.","Nine notes span three octaves. Two of the stretches are impossible for a single human hand."],
+      ["Name That Tune","Ask music fans to identify the last nine notes.","Five tries on a song recognition app turn up one match. It’s the waiting room music at a vet clinic."],
+      ["Call for an Encore","Invite the mystery guest back onstage.","The guest refuses to come out until a stagehand opens a can of tuna on the keyboard."]
+    ],
+    "twist": "The director sends a shot from directly above the piano. Between the black keys, a pair of eyes slowly opens.",
+    "finish": "The theater bills its first duet for two hands and four paws. The cat collects the full fee in canned tuna.",
+    "fail": "The fake solo hits No. 1. The theater suspends everyone except the cat.",
+    "id": 14
+  },
+  {
+    "name": "Long Life Cut Short", "star": "Fu Yishao", "role": "Celebrity Chef",
+    "title": "Chef Snips Grandpa’s Longevity Noodle",
+    "lead": "Live at the birthday feast, Fu raises his scissors. Grandpa pounds the table.",
+    "tags": ["Fu Cuts Longevity Noodle","Birthday or Farewell?","A Glint in the Bowl"],
+    "chat": ["Molecular gastronomy again?","What’s stuck on the noodle?"],
+    "clue": "A gold band hangs from the noodle. Freeze the shot. There’s one on the hand holding the chopsticks, too. Where’s Grandpa’s?",
+    "truth": "Grandpa kneaded his wedding ring into the dough. Fu snipped the noodle and fished it out before Grandpa could swallow 50 years of marriage.",
+    "options": [
+      ["Show the Full Table","Play the footage before and after the slam.","Grandpa points to the scissors and yells, “Quick!” Every relative at the table starts digging through their own bowl."],
+      ["Spot the Glint","Offer a reward. What’s that shine in the bowl?","Someone zooms in 80 times and asks why the restaurant serves noodles tossed with hardware."],
+      ["Fish It Out","Have Fu roll up his sleeves and try again.","Fu raises his chopsticks. “Whose gold is this?” Every hand at the table goes up."]
+    ],
+    "twist": "Grandma elbows her way over from the next table and produces an identical little gold band.",
+    "finish": "Grandma and Grandpa exchange rings all over again. The dish gets a new name, “Tying the Golden Knot.”",
+    "fail": "The snip hits No. 1. Diners send every pair of scissors in the restaurant to a temple for a blessing.",
+    "id": 15
+  },
+  {
+    "name": "Landlocked Yacht", "star": "Qiao Baiwan", "role": "Livestream Queen",
+    "title": "Island Getaway or Apartment Block?",
+    "lead": "Qiao raves about the salty sea breeze. Viewers recognize their own balconies.",
+    "tags": ["Qiao Fakes a Cruise","Which Subway Stop Is This?","Rubber Ducks on Deck"],
+    "chat": ["Mom’s taking in the laundry","Did the ducks pay full fare?"],
+    "clue": "Rubber ducks cover the deck. A crew member in a raincoat makes waves with a hose. Big breeze, stationary boat.",
+    "truth": "Qiao shot a community ad at the local wave pool. The stream cut off the rest of her line. “That salty breeze is from the pickles upstairs!”",
+    "options": [
+      ["Show the Lease","Post the rental agreement for the shoot.","The rental is for half a day in the “Overseas Zone.” It bears the stamp of the neighborhood rec center."],
+      ["Duck Hunt","Ask neighbors to share their ocean views.","Seventeen camera angles show the same yacht. Its total voyage comes to three meters."],
+      ["Step Ashore","Have Qiao step off the high seas on camera.","Qiao lifts her skirt and steps straight onto the pool deck. She even fishes out a neighbor’s lost slipper."]
+    ],
+    "twist": "The neighborhood loudspeaker crackles to life. “Island crew, please clear the pool. Water aerobics is starting.”",
+    "finish": "The community ad goes viral. Qiao becomes the neighborhood’s first inland island tour guide.",
+    "fail": "The fake cruise hits No. 1. Building management bills Qiao for half a day of yacht parking.",
+    "id": 16
+  },
+  {
+    "name": "Excess Baggage", "star": "Zhou Dayong", "role": "Veteran Actor",
+    "title": "One Actor, Six Suitcases",
+    "lead": "The crew is cutting costs. Zhou is pushing a purple mountain through the airport.",
+    "tags": ["Zhou’s Six Suitcases","Who Pays the Baggage Fees?","Ballet Shoes on Board"],
+    "chat": ["Six seasons of costumes?","Does he dance en pointe?"],
+    "clue": "Pink pointe shoes dangle from the pile. Airport staff say each bag has a tag on a ribbon. Six bags, six colors.",
+    "truth": "The ballet company’s cart broke. Zhou wheeled the dancers’ costumes to their bus and left his own bag in the arrivals hall.",
+    "options": [
+      ["Check Baggage","Publish Zhou’s personal baggage allowance.","The airline checks all six cases. None match Zhou’s records. He didn’t check a single bag."],
+      ["Find the Owners","Ask the owners to claim their suitcases.","Six women comment “Mine!” at the same time. A seventh asks, “Where’s Mr. Zhou’s bag?”"],
+      ["Open a Case","Get the owner’s permission to peek inside.","A pink tutu sits on top. Zhou takes one look. “That’s not my size.”"]
+    ],
+    "twist": "The airport pages Zhou to collect a canvas bag. In the background, six voices count out the beat in perfect unison.",
+    "finish": "The ballet company invites Zhou to take a bow. The program lists him as a guest star, the Prince of Porters.",
+    "fail": "The six suitcases hit No. 1. The crew books Zhou seven hard seats in a row on the train.",
+    "id": 17
+  },
+  {
+    "name": "Rice Revolt", "star": "Su Tang", "role": "Screen Sweetheart",
+    "title": "Su Tang Dumps Lunch on Farm Show",
+    "lead": "The camera cuts to Su Tang tipping a huge bowl of white rice onto the ground.",
+    "tags": ["Su Tang Snubs Farm Cooking","Crew Cuts Away in a Panic","Familiar Bamboo Mat"],
+    "chat": ["How many servings was that?","Why are the chicks in line?"],
+    "clue": "The rice lands on a clean round bamboo tray. There’s no steam at all. A line of baby chicks is already jostling for position.",
+    "truth": "A local cook taught her to sun-dry broken rice for chicken feed. Su Tang ate two bowls at lunch and took half a jar of chili sauce to go.",
+    "options": [
+      ["Post the Full Clip","Show the whole lunch break, uncut.","She polishes off two bowls, then points to the big bowl of rice. “I’m not eating that.”"],
+      ["Ask the Cook","Find out where the leftover rice went.","The cook says Su Tang’s share went to the chickens. It takes her a while to remember that was an afternoon chore."],
+      ["Eat on Camera","Send her back to the village for lunch.","She lifts her bowl and the cook slaps her hand. “You’ve got the chickens’ bowl again!”"]
+    ],
+    "twist": "The director digs up the day’s chore list. Right next to lunchtime, someone has drawn three baby chicks.",
+    "finish": "The cook starts teaching rice drying. The chicks vote unanimously for Su Tang as Feeder of the Year.",
+    "fail": "Food waste hits No. 1. The crew goes back to film what happened to each individual grain of rice.",
+    "id": 18
+  },
+  {
+    "name": "A Taste of Gold", "star": "Shen Yanzhi", "role": "Aloof Film Star",
+    "title": "Shen Bites Chunk Out of Gold Trophy",
+    "lead": "Shen finishes a speech about respecting his peers and takes a bite of his prize.",
+    "tags": ["Shen Bites Trophy","How Soft Is That Gold?","Host Offers a Napkin"],
+    "chat": ["Are those teeth insured?","Wait, is that a filling?"],
+    "clue": "There’s something dark brown under the gold foil, scored into neat little squares. A waiter offers Shen a napkin.",
+    "truth": "A chocolate trophy from the afterparty ended up onstage. Shen tasted hazelnuts and quickly warned his co-star, who’s allergic.",
+    "options": [
+      ["Check the Props","Get the handover log from the coordinator.","The crew counted this batch of trophies by the plate. The kitchen even stamped the receipt."],
+      ["Test the Gold","Post a close-up of the bite mark.","Fans spot three layers of filling. A dental clinic makes Shen an endorsement offer."],
+      ["One More Bite","Invite the host to try the trophy, too.","The host chews twice, deep in thought. “Does Best Director come in sugar-free?”"]
+    ],
+    "twist": "Backstage, someone wheels in a dessert cart. Six hefty, genuine trophies sit on little dessert plates.",
+    "finish": "The trophies and treats trade places. Shen takes home Best Actor and Best Flavor.",
+    "fail": "The trophy scandal hits No. 1. Next year’s ceremony script comes with three extra words. “No teeth, please.”",
+    "id": 19
+  }
+]
+
+;
+
+/* branches-en-1.js */
+window.BRANCHES_EN = [
+  { // 00
+    follow: [
+      [
+        ["Clear It Up","That table was for producers only."],
+        ["Ask the Director","“Did they pay you in full yet?”"],
+        ["Set Another Place","Invite him on air, ledger and all."]
+      ],
+      [
+        ["Decline Politely","“Thanks for the love! Still single.”"],
+        ["Call for Edits","A suit for the gown. A contract for roses."],
+        ["Go Public","“My one true love? A deposit alert.”"]
+      ],
+      [
+        ["Hit Mute","Check which terms can go public."],
+        ["Finish the Line","Caption the stream “We talked money.”"],
+        ["Call the Producer","Dare him to go another four hours."]
+      ]
+    ],
+    reveal: [
+      ["Show the IOU","Hide the names. Keep the fee in frame."],
+      ["Compare Notes","Who else only got 20%?"],
+      ["Go Live for Pay","Stay live till the last cent lands."]
+    ],
+    aftermath: [
+      ["Demand a Date","Get the studio to post a payment date."],
+      ["Ask the Crew","Who else got a brown envelope?"],
+      ["Post a Dating Ad","“My one ask? Pay me for my last film.”"]
+    ],
+    last: [
+      ["Post Receipts","Sort the deposits by date and time."],
+      ["Pass Out Candy","Chocolates for everyone who got paid!"],
+      ["Spoil the Ending","She and her paycheck finally got together."]
+    ]
+  },
+  { // 01
+    follow: [
+      [
+        ["Trace the Sound","Show where the crowd mics were."],
+        ["Find Class 3","Ask their teacher to take attendance."],
+        ["Swap Jobs","Have Gu sing backup from the crowd."]
+      ],
+      [
+        ["Check the Clips","Match voices to the tape and seat map."],
+        ["Pop Quiz","What did you yell after that high note?"],
+        ["Form a Band","All 400 are in. Our single drops tonight."]
+      ],
+      [
+        ["Sing a Cappella","Empty the hall. Record every breath."],
+        ["Flash a Sign","Hold up a glowing “Let him sing this bit!”"],
+        ["Trade Places","Give the crowd the mic. He can scream."]
+      ]
+    ],
+    reveal: [
+      ["Ask the Teacher","What do those red circles mean?"],
+      ["Cut a Wide Shot","Mix the choir by where everyone sat."],
+      ["Class Encore","Kids sing the verse. He yells “All rise!”"]
+    ],
+    aftermath: [
+      ["Check the Mix","Post the soundboard log from the show."],
+      ["Roll Credits","Thank Class 3 for the chorus."],
+      ["Get a Grade","Let the music teacher grade our star."]
+    ],
+    last: [
+      ["Mix in Stereo","Star on the left. Crowd on the right."],
+      ["Graduation Gift","Class video, with Gu as backup dancer."],
+      ["Make Him a Fan","Give Gu a light-up sign for Class 3."]
+    ]
+  },
+  { // 02
+    follow: [
+      [
+        ["Send a Van","Have it wait at the depot for batch two."],
+        ["Track It Live","Film the courier scanning the first order."],
+        ["Send the Boss","Qiao hauls big bags door to door."]
+      ],
+      [
+        ["Make It Free","Refund now. Send the big bag anyway."],
+        ["Pin That Photo","“We really should’ve thought bigger.”"],
+        ["Origami Showdown","Refund slip won’t fit? Get double back."]
+      ],
+      [
+        ["Play the Audio","Clarify which item can’t ship yet."],
+        ["Clock Ginger Out","Film the bag inspection in one take."],
+        ["Talk Terms","What’s Boss Ginger’s price to move out?"]
+      ]
+    ],
+    reveal: [
+      ["Call the Depot","Ask the manager about those notes."],
+      ["Find a New Bed","Set up a new nest for the warehouse cat."],
+      ["Review the Boss","Ship it or quit. Her call."]
+    ],
+    aftermath: [
+      ["Rush Delivery","Overnight the big bags at our expense."],
+      ["Stream the Move","Watch Ginger move out with six kittens."],
+      ["Live Giveaway","Let Ginger pick who gets a free order."]
+    ],
+    last: [
+      ["Check Each Order","Close it when the big bag arrives."],
+      ["Matching Bags","Buyers and cats pose with one bag each."],
+      ["Let Her Quit","Turn in the badge, Ginger. Keep the box."]
+    ]
+  },
+  { // 03
+    follow: [
+      [
+        ["Ask the Crew","Show the log of fragile items checked in."],
+        ["Check the Base","Get a shot of the brace holding up No. 2."],
+        ["Price Check","Ask his agent who costs more to drop."]
+      ],
+      [
+        ["Stand Up, Zhou","Have the real Zhou rise and wave."],
+        ["Ask His Wife","Which one looks like the man she married?"],
+        ["Honor the Vote","Send the winner home to do the dishes."]
+      ],
+      [
+        ["Cue the Host","Explain why it’s a two-man interview."],
+        ["Zoom In","Show off the quiet one’s shiny forehead."],
+        ["Peer Review","Ask Zhou to rate his co-star’s delivery."]
+      ]
+    ],
+    reveal: [
+      ["Unveil It Early","Get the wax museum director onstage."],
+      ["Cool It","Show the crew blasting one Zhou with AC."],
+      ["Give an Award","Best Supporting Actor in Extreme Heat."]
+    ],
+    aftermath: [
+      ["Museum Apology","Explain why the unveiling ran late."],
+      ["Time Lapse","Cut four hours down to a four-second nap."],
+      ["All-Nighter Poll","Who can keep wax Zhou company till dawn?"]
+    ],
+    last: [
+      ["Take a Bow","Walk one Zhou off. Wheel the other out."],
+      ["Spot the Real One","Tell fans to look for the dark circles."],
+      ["Name a Successor","Wax Zhou does appearances. Real Zhou naps."]
+    ]
+  },
+  { // 04
+    follow: [
+      [
+        ["Play the Comms","Air the director’s calls to hurry up."],
+        ["Trace the Glare","Draw a dotted line to her real target."],
+        ["Pass the Mic","Get all seven to explain why they bowed."]
+      ],
+      [
+        ["Check the Fabric","Ask the designer what the egg is made of."],
+        ["Update the Menu","All three cafés post “Egg for show only.”"],
+        ["Debut a Look","Add bacon epaulets to her gown."]
+      ],
+      [
+        ["Show the Sole","Zoom in on the glue behind the egg."],
+        ["Test the Grip","Let the host show off his new traction."],
+        ["Costume Change","Fried egg shoes for everyone!"]
+      ]
+    ],
+    reveal: [
+      ["Get the Facts","Ask the newcomer what nearly went wrong."],
+      ["Cue the Kid","Let the little model show the safe route."],
+      ["Cue the Director","Make the director walk last in slippers."]
+    ],
+    aftermath: [
+      ["Check the Props","Inspect the grip stickers on every shoe."],
+      ["Team Up","Escort the young model down the carpet."],
+      ["Stop the Rush","Show the director a yolk-yellow card."]
+    ],
+    last: [
+      ["Apologize Live","Explain the safety fixes and new schedule."],
+      ["Name the Brand","Who made those fried egg grips?"],
+      ["Serve the Finale","Strut like a queen on two fried eggs."]
+    ]
+  },
+  { // 05
+    follow: [
+      [
+        ["Check the Gear","Play the raw track. No voice changer."],
+        ["Listen Closely","Isolate the sound of cracking seeds."],
+        ["Check the Species","Run the voice through a bird call app."]
+      ],
+      [
+        ["Switch Angles","Show the whole shot above the chair."],
+        ["Ask a Witness","Ask whoever laughed the loudest."],
+        ["Move the Chair","See if the insults move with it."]
+      ],
+      [
+        ["Split the Screen","Get both sides on camera at once."],
+        ["Find the Teacher","Ask the boss for his favorite catchphrase."],
+        ["Ask for a Raise","Teach it “Pay me more!” Call the boss."]
+      ]
+    ],
+    reveal: [
+      ["Call the Owner","Tell the boss to come with a birdcage."],
+      ["The Seed Test","Shake a bag of seeds. Wait for the voice."],
+      ["Joint Apology","Boss and bird read alternate lines."]
+    ],
+    aftermath: [
+      ["Play the Call","“Please come pick up your bird!”"],
+      ["Echo the Boss","He says a line. The parrot repeats it."],
+      ["New Catchphrase","Teach it to say “The first take was fine.”"]
+    ],
+    last: [
+      ["Amend the Deal","Add a no-birds-in-the-studio clause."],
+      ["Get a Signature","A claw print confirms the handoff."],
+      ["Clock Out Early","Send the bird to take the boss’s meetings."]
+    ]
+  },
+  { // 06
+    follow: [
+      [
+        ["Check the Scans","Which ticket actually got scanned?"],
+        ["Trace the Toy","Which screening gave out red dinos?"],
+        ["Double Act","Act out both reviews with hand puppets."]
+      ],
+      [
+        ["Verify Reviews","Match the raves to their actual showtimes."],
+        ["Ask the VFX Team","Who exactly did they put a tail on?"],
+        ["Tail on Tour","Send Shen Yanzhi on tour, tail and all."]
+      ],
+      [
+        ["Add a Parody Tag","Post the clip. Apologize to the director."],
+        ["Let Evil Speak","Ask the villain to rate his new co-star."],
+        ["Director’s Cameo","Have the director voice a second dino."]
+      ]
+    ],
+    reveal: [
+      ["Scan Both Codes","Film where the two QR codes lead."],
+      ["Sort the Reviews","Give each film its mole or dino back."],
+      ["Family Screening","He explains espionage in a dino suit."]
+    ],
+    aftermath: [
+      ["Swap the Signs","Fix the rating codes at both screens."],
+      ["Ask His Nephew","Which dinosaur was missing?"],
+      ["Pitch a Crossover","Wait. What if the mole is a dinosaur?"]
+    ],
+    last: [
+      ["Undo the Mix-Up","Let both crowds rate the right film."],
+      ["Dub a Bonus Scene","Have Shen teach the password in dinosaur."],
+      ["Casting Call","Seeking a T. rex who knows the password."]
+    ]
+  },
+  { // 07
+    follow: [
+      [
+        ["Show the Transfer","Post the receipt with names redacted."],
+        ["Check the Card","Ask the florist who wrote that note."],
+        ["Try, Try Again","Ask the groom what went wrong last time."]
+      ],
+      [
+        ["Check the Code","Let the florist verify it in private."],
+        ["Compare Entrances","Have both guards compare building signs."],
+        ["Send 17 Gifts","A scallion for each would-be rose thief."]
+      ],
+      [
+        ["Switch to Text","Quit yelling. Confirm the address by DM."],
+        ["Let Qiang Talk","How does the groom know Gu?"],
+        ["Rewrite the Hit","Work “Waiting for Qiang” into his single."]
+      ]
+    ],
+    reveal: [
+      ["Check the Street","Same building number. Same street?"],
+      ["Send a Car","Have the drivers swap map pins first."],
+      ["Duet in the Rain","Two lost guys sing “Where Are You?”"]
+    ],
+    aftermath: [
+      ["Redeliver","Send the florist to the right complex."],
+      ["Spot the Mix-Up","Do the two complexes really look alike?"],
+      ["Cue the Dancers","Line them up in an arrow down the street."]
+    ],
+    last: [
+      ["Get Their OK","Post a thank-you photo from the couple."],
+      ["Log the Detour","Publish every mile he rode in the rain."],
+      ["Take Orders","Local roses. Guaranteed by next year."]
+    ]
+  },
+  { // 08
+    follow: [
+      [
+        ["Post the Catalog","Show what the auction lot is made of."],
+        ["Follow the Money","Ask the auctioneer who the chicken helped."],
+        ["Price per Gram","How many homes would one wing buy?"]
+      ],
+      [
+        ["Count Twice","One list for food, one for auction lots."],
+        ["Spot the Fake","Ask the chef which chicken has a clasp."],
+        ["Chef on Parade","Chicken in one hand, purse in the other."]
+      ],
+      [
+        ["Zoom In","Show the zipper and the charm clasp."],
+        ["Check Capacity","What fits in the other wing?"],
+        ["Three Looks","Handbag, crossbody, fanny pack."]
+      ]
+    ],
+    reveal: [
+      ["Measure Again","Check the units. Which lots were affected?"],
+      ["Compare Sizes","Borrow the next guest’s ring for scale."],
+      ["Offer a Trade","One bird for that diamond “bracelet”?"]
+    ],
+    aftermath: [
+      ["Fix the Listing","Post the charm’s true size with units."],
+      ["Complete the Look","Hold the bag. Clip on the whole roast."],
+      ["Flip the Design","Make the bag a charm for the chicken."]
+    ],
+    last: [
+      ["Post the Total","Have the hosts share the final tally."],
+      ["Model the Charm","Show how to wear a drumstick properly."],
+      ["Open Bidding","One last lot. A life-size chicken wing."]
+    ]
+  },
+  { // 09
+    follow: [
+      [
+        ["Read the Label","Show who the blue carton says it’s for."],
+        ["Check the Receipt","Spot the paw print on the delivery slip."],
+        ["Audit Ginger","How many days’ pay is a month of milk?"]
+      ],
+      [
+        ["Leave a Camera","Set one camera rolling. Everyone out."],
+        ["Bring a Box","Offer the guest a private cardboard suite."],
+        ["Go on Strike","Our guest demands a three-fish raise."]
+      ],
+      [
+        ["Read the Deal","Check what Qiao and the cat each endorse."],
+        ["Post Her Résumé","Makes great biscuits. Picky about milk."],
+        ["Go to the Top","Let the boss negotiate with the cat."]
+      ]
+    ],
+    reveal: [
+      ["Show the Carton","Read out the ingredients in the pet milk."],
+      ["Let Ginger Pick","Give Boss Ginger a choice of two flavors."],
+      ["Swap the Talent","Cat on camera. Qiao on dish duty."]
+    ],
+    aftermath: [
+      ["Store Separately","Split up the cartons. Label the pet shelf."],
+      ["Stream Snack Time","Show who’s sipping from that saucer."],
+      ["Take Bids","Whoever offers the most cans goes first."]
+    ],
+    last: [
+      ["Brand Statement","One’s for people. One’s for cats."],
+      ["Seal the Deal","Have Ginger sign with a paw print."],
+      ["Trade Jobs","Qiao Baiwan now opens cans full time."]
+    ]
+  }
+];
+
+;
+
+/* branches-en-2.js */
+// Stories 10–19 follow the first ten entries in BRANCHES_EN.
+window.BRANCHES_EN.push(...[
+  { // 10
+    follow: [
+      [
+        ["Rewind 3 Seconds", "Show what came before “Help!”"],
+        ["Zoom In", "Count the legs on that black jewel."],
+        ["Wanted Poster", "Have His Majesty sketch the assassin."]
+      ],
+      [
+        ["Finish the Post", "Let the rookie finish his compliment."],
+        ["Royal Checkup", "Ask the set medic why filming stopped."],
+        ["Royal Autograph", "Have him sign a fan “Nice hit, sir!”"]
+      ],
+      [
+        ["Call Cut", "Take off the crown and check the props."],
+        ["Kitchen Cam", "Ask why both leads fled to the kitchen."],
+        ["Crown a Winner", "Give the faster one the chase scene."]
+      ]
+    ],
+    reveal: [
+      ["Check the Props", "Ask the crew what the syrup was for."],
+      ["Trace the Buzz", "Zoom in on the speck above the extras."],
+      ["Pay the Extras", "Cut a separate check for every bee."]
+    ],
+    aftermath: [
+      ["Ditch the Syrup", "Swap out the props that draw bees."],
+      ["Map the Flight", "Trace the route from feast to crown."],
+      ["Royal Decree", "“Henceforth, we take our tea unsweetened.”"]
+    ],
+    last: [
+      ["All Clear", "Film both leads confirming they’re fine."],
+      ["Fan Mail", "Ask the rookie to sign the fan for Zhou."],
+      ["That’s a Wrap", "Throw a wrap party for the tiniest extras."]
+    ]
+  },
+  { // 11
+    follow: [
+      [
+        ["Check Her Role", "Ask the planner to reveal her job title."],
+        ["Cue the MC", "Read out Su Tang’s wedding intro."],
+        ["Lost and Found", "Will the real bride please claim Su Tang?"]
+      ],
+      [
+        ["Caption the Clip", "Subtitle every word the bridesmaid yelled."],
+        ["Slow the Start", "Did her foot move before the signal?"],
+        ["File a Protest", "Let the bridesmaids apply track rules."]
+      ],
+      [
+        ["Crop the Map", "Show the loop. Keep the address private."],
+        ["Compare Laps", "On which lap did she break into a sprint?"],
+        ["Beat Her Time", "Challenge fans to race in bridal gowns."]
+      ]
+    ],
+    reveal: [
+      ["Post the Results", "Share the relay roster and split times."],
+      ["Finish Line Cam", "Who’s waiting in white at the finish?"],
+      ["Postrace Report", "Ask the groom how much drag a gown adds."]
+    ],
+    aftermath: [
+      ["Ask the Bride", "Why did she need a last-minute sub?"],
+      ["Pass the Bouquet", "The bride swaps flowers for the baton."],
+      ["Instant Replay", "Give the wedding a sports commentator."]
+    ],
+    last: [
+      ["Return the Gown", "Show the dress back on its hanger."],
+      ["Medal Ceremony", "A ring for the bride. Gold for Su Tang."],
+      ["New Invitations", "Gifts welcome. Starting lanes by lottery."]
+    ]
+  },
+  { // 12
+    follow: [
+      [
+        ["Take Attendance", "Count the morning drills he missed."],
+        ["Visit the Studio", "Ask the next class about the house rules."],
+        ["Pay His Dues", "Seven routines. Only she can call time."]
+      ],
+      [
+        ["Show the File", "Reveal the original recording’s filename."],
+        ["Poll the Fans", "When would you dread hearing that line?"],
+        ["Free Download", "Put the clip on the alarm tone charts."]
+      ],
+      [
+        ["Say Thanks", "Finish the routine, then thank the fan."],
+        ["Teach the Moves", "Cut the clip into a dance tutorial."],
+        ["Hit Shuffle", "See if the alarm can cue an encore."]
+      ]
+    ],
+    reveal: [
+      ["Post Call Time", "When does the troupe meet for practice?"],
+      ["Roll Call", "Go live at 7:30 a.m. Who’s missing?"],
+      ["Surround Sound", "Seven bears. One bedroom concert."]
+    ],
+    aftermath: [
+      ["Ask His Teacher", "How did that line end up in a bear?"],
+      ["Wake-Up Cam", "Film the dancers as the alarms go off."],
+      ["Let Fans Judge", "Late tomorrow? Do press in a bear suit."]
+    ],
+    last: [
+      ["Class Photo", "Pose with his teacher and the teddy."],
+      ["Return the Favor", "Record “Class dismissed!” for his teacher."],
+      ["Set All Seven", "Stream the seven-bear wake-up call."]
+    ]
+  },
+  { // 13
+    follow: [
+      [
+        ["Check the Proof", "Ask the printer for the original design."],
+        ["Patch It Up", "Have each lead hold half the torn letter."],
+        ["Split the Credit", "Give his co-star half the S in Shen."]
+      ],
+      [
+        ["Pin the Original", "Keep the full post up, “NOT” and all."],
+        ["Say It Again", "Have his co-star say “NOT” three times."],
+        ["Print a Banner", "Hang one giant “NOT” across the stage."]
+      ],
+      [
+        ["Clear the Set", "Move the cast out. Secure the backdrop."],
+        ["Wheel Cam", "Zoom in on the fabric caught in the wheel."],
+        ["Call It Out", "“Hey, backdrop! Want a close-up too?”"]
+      ]
+    ],
+    reveal: [
+      ["Wide Replay", "Show the accident in the uncut wide shot."],
+      ["Take the Wheel", "Let the wheel explain how it got roped in."],
+      ["Name the Lead", "“Starring the four-wheeled prop cart.”"]
+    ],
+    aftermath: [
+      ["Inspect the Set", "Check every wheel and support on set."],
+      ["New Photo Op", "Have both stars unfurl a fresh banner."],
+      ["Rank by Strength", "Top billing goes to whoever pulled harder."]
+    ],
+    last: [
+      ["Take Turns", "Print two posters. Swap the names."],
+      ["Give Credit", "Put the cart mechanic’s name in huge type."],
+      ["Roll It Out", "Give the wheel center stage at the event."]
+    ]
+  },
+  { // 14
+    follow: [
+      [
+        ["Sync the Keys", "Match the key log to footage of her hands."],
+        ["Ask a Pianist", "How many hands would those notes take?"],
+        ["Revise the Score", "Write the extra notes on a staff for paws."]
+      ],
+      [
+        ["Call the Vet", "Request the original waiting room music."],
+        ["Boost the Bass", "Turn up the purring under the piano."],
+        ["Drop a Single", "Debut “The Night Before the Snip.”"]
+      ],
+      [
+        ["Backstage Cam", "Film the guest taking the tuna bait."],
+        ["Name a Price", "How many fish per note?"],
+        ["Cue the Crowd", "Get the crowd to meow the guest onstage."]
+      ]
+    ],
+    reveal: [
+      ["Wide Replay", "Follow those eyes through the whole solo."],
+      ["Show Its ID", "Post the theater mouser’s résumé."],
+      ["Talk Royalties", "What cut do four paws get?"]
+    ],
+    aftermath: [
+      ["Add a Cue", "Add a timestamp for the cat’s entrance."],
+      ["Mark the Score", "Swap nine notes for nine paw prints."],
+      ["Piano Duel", "Let the cat compete for the piano bench."]
+    ],
+    last: [
+      ["Mark the Clip", "Flag all nine notes the cat played."],
+      ["Bonus Track", "Save the purrs for a hidden track."],
+      ["Set the Rate", "Nine cans a song. Sustain costs extra."]
+    ]
+  },
+  { // 15
+    follow: [
+      [
+        ["Ask Grandpa", "What was he in such a rush to find?"],
+        ["Inspect the Bowl", "What shape is everyone looking for?"],
+        ["Treasure Hunt", "Winner does the dishes for the family."]
+      ],
+      [
+        ["Trace the Dough", "Find out who kneaded this batch of dough."],
+        ["Hardware Check", "Rule out nuts and bolts one by one."],
+        ["Test a Special", "Try our new Golden Anniversary Noodles."]
+      ],
+      [
+        ["Check the Band", "Ask the owner to recite the engraving."],
+        ["Find a Witness", "Bring out the one who gave him the ring."],
+        ["Pop the Question", "Hands up? Name your wedding date."]
+      ]
+    ],
+    reveal: [
+      ["Check the Match", "Ask for a wedding photo to ID the rings."],
+      ["Renew the Vows", "Give them chopstick mics for their vows."],
+      ["Change the Party", "It’s a wedding now. More gifts, please!"]
+    ],
+    aftermath: [
+      ["Chef’s Apology", "Explain what happened over fresh noodles."],
+      ["Go for Gold", "Ask Grandpa how long he’s worn that ring."],
+      ["Cut to Romance", "“The noodle broke. Their bond held.”"]
+    ],
+    last: [
+      ["Hold Hands", "Post their clasped hands, rings and all."],
+      ["One More Dish", "Serve the couple a plate of wedded bliss."],
+      ["Pass It On", "Grandpa shares the recipe. No kneading."]
+    ]
+  },
+  { // 16
+    follow: [
+      [
+        ["Show the Permit", "Post the shoot permit for the local ad."],
+        ["Map the Route", "From the market to the Overseas Zone."],
+        ["Sell Tickets", "Book a luxury cruise around the block."]
+      ],
+      [
+        ["Show the Plan", "Show the whole shoot used one location."],
+        ["Go Epic", "Cut three meters into a world tour."],
+        ["Race a Duck", "First to the pool wall, yacht or duck?"]
+      ],
+      [
+        ["Come Clean", "Admit it’s the neighborhood pool."],
+        ["Slipper Diaries", "Ask its owner how that slipper set sail."],
+        ["Charge a Fee", "One jar of pickles for overseas delivery."]
+      ]
+    ],
+    reveal: [
+      ["Finish the Line", "Play the bit about the pickles."],
+      ["Pass the Helm", "Put the water aerobics coach in charge."],
+      ["Flash Mob", "Hop off the yacht and join water aerobics."]
+    ],
+    aftermath: [
+      ["Post the Ad", "Premiere the full community ad."],
+      ["Trace the Salt", "Interview the pickle maker upstairs."],
+      ["Travel Guide", "“Downstairs. Turn left. Slippers welcome.”"]
+    ],
+    last: [
+      ["Roll Credits", "Credit the pool and the local crew."],
+      ["Open the Set", "Invite neighbors to watch high tide."],
+      ["Expand the Route", "Tomorrow we sail to the pool next door."]
+    ]
+  },
+  { // 17
+    follow: [
+      [
+        ["Check the Tags", "Ask airport staff to contact the owners."],
+        ["Follow the Shoes", "Which ballet opens in town this week?"],
+        ["Plead Their Case", "Give all six suitcases a turn to testify."]
+      ],
+      [
+        ["Match the Tags", "Match each name to a ribbon color."],
+        ["Find His Bag", "Help Zhou track down his own luggage."],
+        ["Help Wanted", "“Assistant wanted. Must remember bags.”"]
+      ],
+      [
+        ["Ask the Owner", "Let the owner explain the costume."],
+        ["Audition Zhou", "Have him show his ballet arm positions."],
+        ["Name the Lead", "“Zhou Dayong stars in Suitcase Lake!”"]
+      ]
+    ],
+    reveal: [
+      ["Roll the Tape", "Start the clip when the cart breaks."],
+      ["Cast Photo", "Six owners and one canvas bag. Say cheese!"],
+      ["Cue the Ballet", "Have Zhou lead Variations on a Cart."]
+    ],
+    aftermath: [
+      ["Troupe Statement", "Let the lead explain the borrowed cart."],
+      ["Line Them Up", "Ask the dancers to pose with their bags."],
+      ["Baggage Ballet", "Improvise a scene from Swans on the Move."]
+    ],
+    last: [
+      ["Final Bag Check", "Six cases, one bag. All back home?"],
+      ["Special Thanks", "Add a luggage director to the program."],
+      ["Take a Bow", "Give the bag a VIP seat. Everyone bows."]
+    ]
+  },
+  { // 18
+    follow: [
+      [
+        ["Raw or Cooked?", "Show close-ups of both kinds of rice."],
+        ["Keep Rolling", "Hear who she’s saving that rice for."],
+        ["Cast a Double", "Which chicken takes bowl three for her?"]
+      ],
+      [
+        ["Check the Times", "Compare shoot logs for lunch and chores."],
+        ["Ask Around", "Who was on chicken duty that day?"],
+        ["Poll the Flock", "Let the chickens pick their lunch buddy."]
+      ],
+      [
+        ["Label the Bowls", "Let the cook show which bowl is which."],
+        ["Quiz Su Tang", "Let her retake the farm chores quiz."],
+        ["Swap Jobs", "She serves. The chickens get guest seats."]
+      ]
+    ],
+    reveal: [
+      ["Post Her Chores", "Show when she had to dry the broken rice."],
+      ["Follow a Grain", "Track it from bamboo tray to feed dish."],
+      ["Bonus Episode", "Three chicks. Three restaurant reviews."]
+    ],
+    aftermath: [
+      ["Unmute the Cook", "Put her voice back over the lesson."],
+      ["Sauce Check", "Two bowls later, what did she take home?"],
+      ["Chick Cam", "Recut lunch as an all-you-can-peck buffet."]
+    ],
+    last: [
+      ["Joint Statement", "Have locals and crew explain the rice."],
+      ["Shoot a Sequel", "Su Tang dries rice. The chicks supervise."],
+      ["Rank Appetites", "Who ate more, Su Tang or the entire flock?"]
+    ]
+  },
+  { // 19
+    follow: [
+      [
+        ["Ask the Chef", "Match the menu to the trophy order."],
+        ["Check the Trays", "What’s sitting on the dessert table?"],
+        ["Put Him Onstage", "“Chef, how many plates of Best Actor?”"]
+      ],
+      [
+        ["Post the Recipe", "Have the chef label all three layers."],
+        ["Turn Them Down", "“My teeth are average. The trophy’s soft.”"],
+        ["Invite Reviews", "Let food bloggers rate the gold content."]
+      ],
+      [
+        ["Sort the Awards", "Check what each trophy is made of."],
+        ["Ask the Director", "How sweet do they like their awards?"],
+        ["Take Orders", "“Judges, how sweet for Best Actress?”"]
+      ]
+    ],
+    reveal: [
+      ["Try That Again", "Check names. Label the hazelnut desserts."],
+      ["Tour the Room", "Show off the mix-up. Parade both trays."],
+      ["One More Award", "Have Shen present Best Supporting Filling."]
+    ],
+    aftermath: [
+      ["Check Each Seat", "Make sure everyone got the right trophy."],
+      ["Give Thanks", "Thank Shen for the hazelnut warning."],
+      ["New Rules", "Next year, taste blind before voting."]
+    ],
+    last: [
+      ["Group Photo", "Gold in one hand, dessert in the other."],
+      ["Best Save", "Give Shen a speech for saving the day."],
+      ["Live Taste Test", "Swap thank-you speeches for tasting notes."]
+    ]
+  }
+])
+
+;
+
+/* chat-en.js */
+window.CHAT_EN = [
+  ["Who kicked the director out?", "Free wedding pics with gossip", "Is this a date or a thesis?"],
+  ["Class 3, homework’s due!", "Baby teeth and a singing gig?", "Let the headliner sing!"],
+  ["Can my grandkids sign for it?", "Can’t even fit a complaint", "Does it come with the purr?"],
+  ["Is the other one shatterproof?", "His wife wants a trade", "He acts in his sleep"],
+  ["Is bowing a team sport?", "Couture with a side of toast", "How low can that host go?"],
+  ["We’re checking species now?", "That chair needs a union", "The boss just met his match"],
+  ["Undercover at the kids’ show", "Does the tail get paid too?", "The villain eats his co-stars"],
+  ["Who got the last bouquet?", "Split 101 roses 17 ways?", "Everyone knows Qiang now"],
+  ["Does the bird come with land?", "Did the chicken multiply?", "Did the chicken drive here?"],
+  ["Ginger? I know that name", "Bribe the guest to drink?", "Poaching talent on air!"],
+  ["Sire, what’s the emergency?", "Who taught him to pause?", "His Majesty fled to lunch"],
+  ["Is Team Bride hiring?", "She stole WHAT?", "Cold feet, fast laps"],
+  ["Seven WHAT exactly?", "The bear does its own vocals", "That bear’s got a remote"],
+  ["Does half a name get billing?", "They cut the NOT?!", "The wall wants top billing"],
+  ["How many fit under a piano?", "My cat just sat up", "Paid in fish tonight?"],
+  ["Family treasure hunt!", "By the bowl or by the gram?", "Time for a lie detector"],
+  ["City hall has a navy now?", "I’ve rolled farther in bed", "The slipper sailed farther"],
+  ["Did the bags book themselves?", "No. 7 is the real fan", "He knows his tutu size"],
+  ["Picky after TWO bowls?", "The cook’s edit is brutal", "What do you mean, AGAIN?"],
+  ["Best Actor by the plate", "Dentists beat PR to it", "Check the director’s glucose"]
+]
+
+window.AFTER_EN = [
+  ["I shipped her with an IOU", "A match made in payroll"],
+  ["Class 3 paid to work overtime", "Does this count as finals?"],
+  ["My bag’s on maternity leave", "Ships when the kittens wean"],
+  ["Wax works harder than I do", "Wake up, your twin’s melting"],
+  ["An egg saved the day", "The director nearly got fried"],
+  ["That bird chose violence", "Even the bird reads ad copy"],
+  ["One scan, two double agents", "Even the reviews are spies"],
+  ["Two guys, zero GPS", "Right rain, wrong building"],
+  ["The charm outweighs the bag", "Ring guy just hit the jackpot"],
+  ["Ginger gets more gigs than me", "Does Ginger need an agent?"],
+  ["One fan saved the dynasty", "Send the assassin to the hive"],
+  ["Till baton do us part", "Can I jog to the buffet?"],
+  ["That bear has tenure", "He sings his own wake-up call"],
+  ["Top billing goes to the cart", "Half a letter saved a life"],
+  ["No wonder it’s so catchy", "Is the tail conducting?"],
+  ["He nearly ate 50 years of love", "Gold prices per bowl now?"],
+  ["Upstairs makes the sea breeze", "The landlord owns the ocean"],
+  ["Carried six, lost his own", "Swan Lake, now with wheels"],
+  ["Chicks get rice, I get tea", "Separate tables for the hens"],
+  ["More sugar than gold", "Read the label before you win"]
+]
+
+;
+
 /* rules.js */
 ;(() => {
 'use strict'
@@ -1145,8 +2381,8 @@ function setup(id) {
  const [heat,drama]=beginnings[id]
  return {id,heat,drama,initial:heat,money:24,round:1,clue:0,log:[],end:-1,record:[],seed:Math.floor(Math.random()*3)}
 }
-function options(g){
- const b=BRANCHES[g.id],s=STORIES[g.id]
+function options(g,stories=STORIES,branches=BRANCHES){
+ const b=branches[g.id],s=stories[g.id]
  if(g.round===1)return s.options
  if(g.round===2)return b.follow[g.log[0].i]
  if(g.round===3)return b.reveal
@@ -1206,13 +2442,103 @@ function act(g,i,rng=Math.random){
  else g.round++
  return entry
 }
-function trends(g){
- const s=STORIES[g.id],z=g.log[g.log.length-1],r=g.log.length
+function trends(g,s=STORIES[g.id],alternate){
+ const z=g.log[g.log.length-1],r=g.log.length
  if(!z)return s.tags.map((tag,i)=>({tag,heat:Math.max(1,g.heat-i*14),main:i===0}))
- const others=[z.i===3?'原来我们都看错了':s.star+z.name,s.tags[1],s.tags[2],'经纪人还好吗','公关部今晚不睡了']
+ const others=alternate||[z.i===3?'原来我们都看错了':s.star+z.name,s.tags[1],s.tags[2],'经纪人还好吗','公关部今晚不睡了']
  return [{tag:s.tags[0],heat:g.heat,main:true},{tag:others[0],heat:clamp(Math.round((z.before+g.heat)*.42)+(z.i===2?14:2),18,96)},{tag:others[1+(r-1)%4],heat:clamp(34+g.seed*4+r*3,14,93)}].sort((a,b)=>b.heat-a.heat)
 }
 window.Rules={tiers,prices:costs,endings,setup,options,incident,chance,price,act,trends,chatter,pick,profile,trait}
+})()
+
+;
+
+/* locales.js */
+;(()=>{
+'use strict'
+// Game saves use the original action indices and text. Translate a view of each
+// log entry on demand so saves from earlier releases stay valid in either language.
+const key='hs.pressroom.language'
+let en=false
+try{en=localStorage.getItem(key)==='en'}catch{}
+const t=(zh,english)=>en?english:zh
+const all=()=>en?STORIES_EN:STORIES
+const options=g=>en?Rules.options(g,STORIES_EN,BRANCHES_EN):Rules.options(g)
+const endings=[
+ ['Hard Evidence','Win by publishing your evidence.','✓'],
+ ['Flat Broke','Win with no money left.','¥'],
+ ['One and Done','Win in the first round.','1'],
+ ['At the Buzzer','Pull off a win in round five.','5'],
+ ['Chaos Agent','Win with a wild move.','!'],
+ ['Close Shave','Finish with 25–29% heat.','%'],
+ ['Clocking Out','Win using low-risk moves only.','Z'],
+ ['Off the Radar','Take the heat down to zero.','0'],
+ ['PR Masterclass','Defuse the scandal within five rounds.','A'],
+ ['PR Goes Viral','Hit 100% heat with a wild move.','!'],
+ ['Public Meltdown','Hit 100% heat with a safer move.','↑'],
+ ['All-Nighter','Run out of rounds before you cool things down.','5']
+]
+const reactions={
+ '时间线对上了':'The timeline checks out.', '这次声明有点东西':'Now that’s a statement!', '公关今天没白加班':'Overtime paid off!',
+ '网友开始玩梗':'Here come the memes!', '路人笑着散场了':'The crowd left laughing.', '评论区突然团结':'The comments agree. For once.',
+ '笑到忘了吃瓜':'Too funny to stay mad!', '全网抢着做表情包':'Everyone’s making memes.', '本人比段子还离谱':'You can’t make this up!',
+ '回应又被放大':'Your reply is under fire.', '评论区发现了漏洞':'Fans found a loophole.', '旧采访突然被翻出':'An old interview resurfaced.',
+ '对家也来蹭热度':'Your rival wants in.', '热评把风向带偏了':'One comment turned the tide.', '二创火过了原片':'The remix beat the original.',
+ '直播切片疯传':'The clip is everywhere!', '全网等着看热闹':'Everyone’s watching now.', '营销号连夜加更':'Gossip feeds are working late.',
+ '原始证据扭转风向':'Proof changed the story.'
+}
+const chatter=[
+ ['Show’s over. Work tomorrow!', 'There’s more to this.', 'Can PR go home yet?', 'Too soon to take sides.', 'BRB, deleting my post.', 'Another plot twist?!', 'Worth staying up for!', 'I’m not out of popcorn!'],
+ ['Can I get a recap?', 'I just got here. What now?', 'How do you top that?', 'Anyone still asleep?', 'Get your popcorn here!', 'Don’t delete that!', 'Got a screenshot!', 'Hold on, my friend’s coming!']
+]
+const interventions={
+ '苏棠':'Su Tang grabs the mic', '顾星野':'Fans rally for Gu', '乔百万':'Qiao lists a dupe',
+ '周大勇':'Zhou pens a reply', '林晚意':'Lin joins the gossip', '沈砚之':'Shen goes incognito', '傅一勺':'Chef Fu goes live'
+}
+const questions=[
+ 'What is she holding?', 'Where did the mic land?', 'What’s sticking out of the big bag?', 'Which actor never blinks?',
+ 'What’s stuck to her gown?', 'Who else is by the mic?', 'What’s between the phones?', 'Check the yellow box behind him.',
+ 'Look at the lining of her bag.', 'What’s behind the coffee machine?', 'What’s moving on the crown?', 'What’s she gripping?',
+ 'Check the time on the bear’s belly.', 'Where’s the end of the banner stuck?', 'Whose paws are on the keys?', 'What’s hanging from that noodle?',
+ 'What’s on deck?', 'What kind of shoes are on the luggage?', 'Who’s waiting to be fed?', 'What color is it inside?'
+]
+function entry(g,e){
+ if(!en||!e)return e
+ const [name,desc]=e.i===3?['Publish Proof',STORIES_EN[g.id].clue]:options({...g,round:e.round})[e.i]
+ return {...e,name,desc,note:reactions[e.note]||'The crowd reacts.'}
+}
+function news(g){
+ if(!en)return Rules.incident(g)
+ const s=STORIES_EN[g.id]
+ switch(g.round){
+  case 1:return ['LIVE',s.lead]
+  case 2:return ['UPDATE',s.options[g.log[0].i][2]]
+  case 3:return ['TWIST',s.twist]
+  case 4:return ['TRUTH',s.truth]
+  default:return ['FINAL',['The chart locks in ten minutes. Make your last response count.','Every reporter wants a quote. You have one shot left.','Another scoop is coming. Wrap this up while you still have their attention.'][g.seed]]
+ }
+}
+function trends(g){
+ if(!en)return Rules.trends(g)
+ const s=STORIES_EN[g.id],last=entry(g,g.log[g.log.length-1])
+ if(!last)return Rules.trends(g,s)
+ return Rules.trends(g,s,[last.i===3?'We Got It All Wrong':s.star+' · '+last.name,s.tags[1],s.tags[2],'Is the Agent Okay?','Another Long Night for PR'])
+}
+function setEnglish(next){
+ en=!!next
+ document.documentElement.lang=t('zh-CN','en')
+ document.title=t('热搜压下去！ · 危机公关','Hot Search Firefighter! · Crisis PR')
+ const meta=document.querySelector('meta[name="description"]')
+ if(meta)meta.content=t('五回合，二十四万，二十场独立危机。今晚，你来接管娱乐圈。','Five rounds. ¥240,000. Twenty celebrity scandals. You’re on PR duty tonight.')
+}
+setEnglish(en)
+window.Locale={
+ t,all,entry,news,options,trends,questions,interventions,
+ get en(){return en},
+ get chatter(){return en?chatter:Rules.chatter},
+ get endings(){return en?endings:Rules.endings},
+ toggle(){setEnglish(!en);try{localStorage.setItem(key,en?'en':'zh')}catch{}}
+}
 })()
 
 ;
@@ -1498,18 +2824,23 @@ window.Rules={tiers,prices:costs,endings,setup,options,incident,chance,price,act
 /* poster.js */
 ;(() => {
 'use strict'
-const art = id => new Promise((resolve,reject)=>{
+const art = (id,error) => new Promise((resolve,reject)=>{
   const src=getComputedStyle(document.documentElement).getPropertyValue('--art'+id).trim()
   const image=new Image()
   image.onload=()=>resolve(image)
-  image.onerror=()=>reject(new Error('战报图片读取失败'))
+  image.onerror=()=>reject(new Error(error))
   image.src=src.replace(/^url\(\s*["']?/, '').replace(/["']?\s*\)$/, '')
 })
 window.makePoster=async function(g) {
+  // Keep the requested language even if the player switches while the photos load.
+  const en=Locale.en, t=(zh,english)=>en?english:zh
   const {id,end,initial,heat,drama,money,round}=g
-  const story=STORIES[id], ending=Rules.endings[end][0], win=end<9
-  const log=g.log||[], move=log[log.length-1]
-  const [image,logo]=await Promise.all([art(1+Math.floor(id/4)),art(0)])
+  const story=Locale.all()[id], ending=Locale.endings[end][0], win=end<9
+  const log=g.log||[], move=Locale.entry(g,log[log.length-1])?.name||story.name
+  const history=[initial,...log.map(a=>a.after)]
+  if(history.length===1) history.push(heat)
+  const error=t('战报图片读取失败','Could not load the case photo.')
+  const [image,logo]=await Promise.all([art(1+Math.floor(id/4),error),en?null:art(0,error)])
   const c=document.createElement('canvas')
   c.width=1080; c.height=1440
   const ctx=c.getContext('2d',{alpha:false})
@@ -1520,7 +2851,9 @@ window.makePoster=async function(g) {
     ctx.lineWidth=size;ctx.strokeStyle=color;ctx.stroke()
   }
   function font(size,weight=800) {
-    ctx.font=weight+' '+size+'px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif'
+    const face=en?(weight>=900?'"Arial Black","Helvetica Neue",Arial,sans-serif':'Arial,"Helvetica Neue",sans-serif')
+      :'"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif'
+    ctx.font=weight+' '+size+'px '+face
   }
   function type(s,x,y,size,color,max=1080,align='left',weight=800,bold=0){
     ctx.save();font(size,weight)
@@ -1536,20 +2869,58 @@ window.makePoster=async function(g) {
   }
   function tilted(x,y,a,fn){ctx.save();ctx.translate(x,y);ctx.rotate(a);fn();ctx.restore()}
   const num=n=>String(n).padStart(2,'0')
-  // Ink masthead, half-tone screen and the original in-game logotype.
+  // Balance English lines by measured width. Prefer clause breaks, avoid dangling articles.
+  function wrap(text,size,weight,width) {
+    font(size,weight)
+    const words=text.replace(/No\. 1/g,'No.\u00a01').split(' ')
+    const best=[{cost:0,lines:[]}]
+    for(let i=1;i<=words.length;i++){
+      for(let j=i-1;j>=0;j--){
+        const line=words.slice(j,i).join(' '), w=ctx.measureText(line).width
+        if(w>width&&j<i-1)break
+        let cost=best[j].cost+1+(1-w/width)**2
+        if(i<words.length){
+          if(/[.!?,]”?$/.test(line))cost-=.12
+          if(/\b(a|an|the|in|on|with|at|to|of|for|and|or|by|from|her|his|its|every|own|whole)$|’s$/i.test(line))cost+=2
+          if(/^(up|down|back)$/i.test(words[i]))cost+=.15
+        }
+        if(!best[i]||cost<best[i].cost)best[i]={cost,lines:[...best[j].lines,line]}
+      }
+    }
+    return best[words.length].lines
+  }
+  // Ink masthead and halftone screen.
   box(0,0,1080,1440,ink)
   box(0,0,1080,155,gradient(0,155,'#131e31','#0c1220'))
   for(let i=0;i<25;i++)for(let j=0;j<13;j++){
     ctx.beginPath();ctx.arc(1080-i*11,10+j*11,Math.max(.5,3-i*.1),0,Math.PI*2)
     ctx.fillStyle='#39404e';ctx.fill()
   }
-  ctx.save()
-  ctx.globalCompositeOperation='lighten'
-  ctx.drawImage(logo,548,0,557,126,18,15,557,126)
-  ctx.restore()
+  if(en) {
+    ctx.save()
+    ctx.transform(1,0,-.15,1,315,0)
+    function mark(text,y,top,bottom,shadow){
+      type(text,0,y+5,73,'#060a13',514,'center',900,12)
+      type(text,0,y+4,73,shadow,514,'center',900,5)
+      type(text,0,y,73,gradient(y-53,y,top,bottom),514,'center',900,1.5)
+    }
+    mark('HOT SEARCH',67,'#fff4ad','#ffb21b','#9b4b0c')
+    mark('FIREFIGHTER!',128,'#ff9870','#ff2336','#93132b')
+    ctx.restore()
+  } else {
+    ctx.save()
+    ctx.globalCompositeOperation='lighten'
+    ctx.drawImage(logo,548,0,557,126,18,15,557,126)
+    ctx.restore()
+  }
   line(607,29,607,124,2,'#7b7f8b')
-  type('深 夜 娱 报',648,85,67,paper,373,'left',900,2)
-  type('公关战报  /  第 '+num(id+1)+' 期',652,129,27,yellow,365)
+  if(en) {
+    type('MIDNIGHT SCOOP',648,74,41,paper,382,'left',900,1)
+    type('CASE REPORT   /   ISSUE '+num(id+1),650,118,26,yellow,378)
+  } else {
+    type('深 夜 娱 报',648,85,67,paper,373,'left',900,2)
+    type('公关战报  /  第 '+num(id+1)+' 期',652,129,27,yellow,365)
+  }
   box(0,151,1080,9,red)
   // Fill the picture window from one cell without bleeding adjacent scenes.
   const w=image.naturalWidth/2, h=image.naturalHeight/2
@@ -1560,46 +2931,59 @@ window.makePoster=async function(g) {
   ctx.imageSmoothingQuality='high'
   ctx.drawImage(image,sx,sy,sw,sh,0,160,1080,574)
   box(0,160,1080,140,gradient(160,300,'#04050a8f','#04050a00'))
-  box(0,426,1080,308,gradient(426,734,'#07081000','#070810f5'))
-  box(48,192,170,53,red)
-  type('独家现场',133,230,31,white,155,'center',900,1)
-  box(789,192,243,53,'#0e1221dd')
-  type('游戏剧情  ·  纯属虚构',910,227,23,white,222,'center',600)
-  type(story.role+'  /  '+story.star,57,593,31,yellow,560)
-  type(story.title,52,691,77,white,970,'left',900,3)
+  const headlines=en?wrap(story.title,62,900,968):[story.title]
+  const extra=(headlines.length-1)*66, fade=426-extra
+  box(0,fade,1080,734-fade,gradient(fade,734,'#07081000','#070810f5'))
+  if(en){
+    box(48,192,215,53,red)
+    type('EXCLUSIVE',155,230,30,white,192,'center',900,1)
+    box(775,192,257,53,'#0e1221dd')
+    type('FICTIONAL STORY',903,227,23,white,230,'center',700)
+  } else {
+    box(48,192,170,53,red)
+    type('独家现场',133,230,31,white,155,'center',900,1)
+    box(789,192,243,53,'#0e1221dd')
+    type('游戏剧情  ·  纯属虚构',910,227,23,white,222,'center',600)
+  }
+  type(story.role+'  /  '+story.star,57,(en?609:593)-extra,31,yellow,en?665:560)
+  headlines.forEach((s,i)=>type(s,52,691-extra+i*66,en?62:77,white,970,'left',900,en?1.5:3))
   // A rubber stamp over the original shot, kept clear of the headline.
-  tilted(901,515,-0.14,()=>{
+  tilted(901,515-extra,-0.14,()=>{
     box(-134,-54,268,108,'#160e12c9')
     const stamp=win?yellow:'#ff504a'
     ctx.lineWidth=6;ctx.strokeStyle=stamp;ctx.strokeRect(-130,-51,260,102)
     ctx.lineWidth=2;ctx.strokeRect(-122,-43,244,86)
-    type(win?'成功压下':end===11?'超时失守':'热搜爆了',0,20,53,stamp,226,'center',900,2)
+    if(en)type(win?'SUCCESS':end===11?'TIME’S UP':'VIRAL',0,16,win||end===11?42:51,stamp,223,'center',900,1.5)
+    else type(win?'成功压下':end===11?'超时失守':'热搜爆了',0,20,53,stamp,226,'center',900,2)
   })
   box(0,734,1080,353,paper)
   box(0,734,1080,9,red)
   box(54,784,161,65,ink)
-  type('结局 '+num(end+1),134,830,33,paper,144,'center')
-  type(ending,240,851,85,red,784,'left',900,3)
+  type(t('结局 ','ENDING ')+num(end+1),134,en?826:830,en?25:33,paper,144,'center')
+  type(ending,240,en?845:851,en?78:85,red,784,'left',900,en?1:3)
   line(54,883,1026,883,3,ink)
-  // Balance the two lines of the headline copy at a natural clause boundary.
   const copy=win?story.finish:story.fail
-  let pair=[copy], best=Infinity
-  font(40,600)
-  if(ctx.measureText(copy).width>964) {
-    for(let i=1;i<copy.length;i++){
-      if(/[，。？！、；：」》）]/.test(copy[i])||/[「《（]/.test(copy[i-1]))continue
-      const a=copy.slice(0,i),b=copy.slice(i)
-      const wa=ctx.measureText(a).width,wb=ctx.measureText(b).width
-      const cost=Math.abs(wa-wb)+Math.max(0,Math.max(wa,wb)-964)*5-(/[，、。？！]/.test(a.slice(-1))?330:0)
-      if(cost<best){pair=[a,b];best=cost}
+  if(en) {
+    let size=39, rows=wrap(copy,size,600,966)
+    while(rows.length>3&&size>20)rows=wrap(copy,--size,600,966)
+    rows.forEach((s,i)=>type(s,54,996+(i-(rows.length-1)/2)*51,size,ink,972,'left',600))
+  } else {
+    let pair=[copy], best=Infinity
+    font(40,600)
+    if(ctx.measureText(copy).width>964) {
+      for(let i=1;i<copy.length;i++){
+        if(/[，。？！、；：」》）]/.test(copy[i])||/[「《（]/.test(copy[i-1]))continue
+        const a=copy.slice(0,i),b=copy.slice(i)
+        const wa=ctx.measureText(a).width,wb=ctx.measureText(b).width
+        const cost=Math.abs(wa-wb)+Math.max(0,Math.max(wa,wb)-964)*5-(/[，、。？！]/.test(a.slice(-1))?330:0)
+        if(cost<best){pair=[a,b];best=cost}
+      }
     }
+    pair.forEach((s,i)=>type(s,54,pair.length===1?1000:959+i*62,40,ink,972,'left',600))
   }
-  pair.forEach((s,i)=>type(s,54,pair.length===1?1000:959+i*62,40,ink,972,'left',600))
   box(0,1081,1080,6,red)
   // Play-by-play trace. The heat is always drawn against a fixed 0–100 scale.
-  type('黑热搜走势',54,1149,29,paper,255)
-  const history=[initial,...log.map(a=>a.after)]
-  if(history.length===1) history.push(heat)
+  type(t('黑热搜走势','Scandal Heat'),54,1149,en?25:29,paper,en?164:255)
   const pts=history.map((n,i)=>[64+i*383/(history.length-1),1291-n*1.02])
   for(const y of [1189,1240,1291])line(64,y,447,y,1.5,'#555361')
   const accent=win?yellow:'#ff5656'
@@ -1614,20 +2998,26 @@ window.makePoster=async function(g) {
     ctx.beginPath();ctx.arc(x,y,8,0,Math.PI*2);ctx.fillStyle=paper;ctx.fill()
   })
   ctx.restore()
-  type(initial+'% → '+heat+'%',451,1150,39,accent,225,'right',900)
+  type(initial+'% → '+heat+'%',451,1150,en?33:39,accent,225,'right',900)
   line(492,1126,492,1307,2,'#555361')
-  type('第 '+round+' 回合   /   最后一招',533,1149,29,paper,487)
-  type(move?.name||story.name,531,1231,64,accent,485,'left',900,2)
-  type('剩余 '+money+' 万    ·    Drama '+drama+'%',533,1296,32,paper,486)
+  type(t('第 '+round+' 回合   /   最后一招','ROUND '+round+'   /   FINAL MOVE'),533,1149,29,paper,487)
+  type(move,531,1231,en?53:64,accent,485,'left',900,en?1:2)
+  const budget=money?'¥'+money*10+'K':'¥0'
+  type(t('剩余 '+money+' 万    ·    Drama '+drama+'%',budget+' left    ·    Drama '+drama+'%'),533,1296,32,paper,486)
   box(0,1341,1080,99,yellow)
-  type('热搜压下去！',52,1405,40,ink,280,'left',900,1)
-  type('游戏战报  /  人物与事件均为虚构',337,1403,26,ink,452,'left',600)
+  if(en) {
+    type('Hot Search Firefighter!',52,1400,26,ink,306,'left',900)
+    type('All characters and events are fictional.',373,1400,23,ink,419,'left',600)
+  } else {
+    type('热搜压下去！',52,1405,40,ink,280,'left',900,1)
+    type('游戏战报  /  人物与事件均为虚构',337,1403,26,ink,452,'left',600)
+  }
   let pos=822
   for(let i=0;pos<1020;i++){
     const width=2+((i+id+3)*(i+end+7)%7)
     box(pos,1367,width,48,ink);pos+=width+3+i%3
   }
-  return new Promise((resolve,reject)=>c.toBlob(blob=>blob?resolve(blob):reject(new Error('无法生成战报')),'image/png'))
+  return new Promise((resolve,reject)=>c.toBlob(blob=>blob?resolve(blob):reject(new Error(t('无法生成战报','Could not export the report.'))),'image/png'))
 }
 })()
 
@@ -1638,6 +3028,7 @@ window.makePoster=async function(g) {
 ;(()=>{
 'use strict'
 const $=s=>document.querySelector(s)
+const L=Locale,t=L.t
 const R=Rules,A=Sound,view=$('#view'),stage=$('#stage'),dialog=$('#dialog'),fx=$('#fx'),key='hs.pressroom.2'
 const pad=x=>('0'+x).slice(-2),signed=x=>(x>0?'+':'')+x,shuffle=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])
 const num=id=>pad([3,1,2,...Array.from({length:17},(_,i)=>i+4)][id])
@@ -1662,9 +3053,10 @@ function layout(){
  $('#shell').style.cssText='width:'+base*scale+'px;height:'+ht*scale+'px'
 }
 window.addEventListener('resize',layout)
-new ResizeObserver(layout).observe($('#screen'))
+if(window.ResizeObserver)new ResizeObserver(layout).observe($('#screen'))
 layout()
 const icons={
+ globe:'<circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/>' ,
  audio:'<path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><path d="M15 8q4 4 0 8m3-11q7 7 0 14"/>',
  muted:'<path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6"/>',
  help:'<path d="M6 8a6 5.5 0 1 1 9 4.7Q12 14 12 16"/><circle cx="12" cy="20" r=".6" fill="currentColor"/>',
@@ -1688,7 +3080,12 @@ const icons={
  zoom:'<path d="M7 2H2v5m15-5h5v5M2 17v5h5m15-5v5h-5"/><circle cx="12" cy="12" r="4"/>',
 }
 const ic=k=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">${icons[k]||''}</svg>`
-const tools=(nav='home')=>`<div class="tools">${tool('sound',data.mute?'开启声音':'关闭声音',data.mute?'muted':'audio')}${tool('help','玩法与设置','help')}${nav==='game'?tool('restart','重新挑战','restart'):document.fullscreenEnabled||document.webkitFullscreenEnabled?tool('fullscreen','切换全屏','expand'):''}</div>`
+function languageButton(reel=false){
+ const label=t('切换到英文 / Switch to English','Switch to Chinese / 切换到中文')
+ return `<button type="button" class="tool lang-toggle" ${reel?'':'data-a="language"'} title="${label}" aria-label="${label}">${ic('globe')}<span lang="${t('en','zh-CN')}">${t('EN','中文')}</span></button>`
+}
+const tools=(nav='home')=>`<div class="tools">${languageButton()}${tool('sound',data.mute?t('开启声音','Enable audio'):t('关闭声音','Mute audio'),data.mute?'muted':'audio')}${tool('help',t('玩法与设置','How to play and settings'),'help')}${nav==='game'?tool('restart',t('重新挑战','Restart case'),'restart'):document.fullscreenEnabled||document.webkitFullscreenEnabled?tool('fullscreen',t('切换全屏','Toggle full screen'),'expand'):''}</div>`
+
 function tool(a,title,i){return `<button type="button" class="tool" data-a="${a}" title="${title}" aria-label="${title}">${ic(i)}</button>`}
 const btn=(a,t,i='',cls='soft',v='')=>`<button type="button" class="${cls}" data-a="${a}" data-v="${v}">${i?ic(i):''}${t}</button>`
 const sprites={logo:[548,0,557,126],siren:[54,138,88,68],cash:[1110,23,64,60],flame:[1418,48,29,34],fire:[964,413,56,47],a0:[920,142,63,64],a1:[1308,144,61,62],p0:[32,680,187,211],p1:[582,680,182,214],p2:[1121,678,174,221]}
@@ -1698,10 +3095,13 @@ function art(name,k=1,cls='feather'){
 }
 function logo(k=1,link=true){
  const tag=link?'button':'div'
- return `<${tag} class="wordmark" ${link?'data-a="home" title="返回主菜单" aria-label="热搜压下去，返回主菜单"':'role="img" aria-label="热搜压下去！"'}>${art('logo',k,'')}</${tag}>`
+ const name=t('热搜压下去！','Hot Search Firefighter!')
+ const face=L.en?`<span class="english-logo" style="--mark:${k}"><b>HOT SEARCH</b><strong>FIREFIGHTER!</strong></span>`:art('logo',k,'')
+ return `<${tag} class="wordmark" ${link?'data-a="home" title="'+t('返回主菜单','Main menu')+'" aria-label="'+name+t('，返回主菜单',', main menu')+'"':'role="img" aria-label="'+name+'"'}>${face}</${tag}>`
 }
+
 const picture=(id,def=false)=>`<span class="shot"><span class="frame-art ${def?'lead-art':''}" style="${def?'background-image:var(--art0);background-size:196% 245%;--xp:6.6%;--yp:44.9%':'background-image:var(--art'+(1+Math.floor(id/4))+');--xp:'+(id%2?99.1:.9)+'%;--yp:'+(id%4>=2?99.1:.9)+'%'}"></span></span>`
-const stamp=(txt='热搜预警')=>`<b class="stamp">${txt}</b>`
+const stamp=(txt=t('热搜预警','TRENDING'))=>`<b class="stamp">${txt}</b>`
 function notify(text){
  const el=$('#toast');el.textContent=text;el.classList.add('show')
  clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),1900)
@@ -1714,29 +3114,36 @@ function fxFlash(hot=false){
 function refresh(){
  clearInterval(interval)
  clearTimeout(stagetime)
- dialog.replaceChildren();modal='';busy=false;view.inert=false;fx.replaceChildren()
+ dialog.textContent='';modal='';busy=false;view.inert=false;fx.textContent=''
  $('#toast').classList.remove('show')
 }
-function home(){
+function home(repaint=false){
  refresh();mode='home';A.scene('menu')
- const hero=data.active?.id??(!data.seen.length?0:nextId());home.next=hero
- const headlines=shuffle(STORIES.filter(s=>s.id!==hero)).slice(0,10).map(s=>`<span><i>◆</i> #${s.tags[0]}#</span>`).join('')
- const cards=(n,cls='')=>`<div class="polaroid ${cls}">${picture(n)}${cls?'':`<i class="tape"></i>${stamp('独家爆料')}<div class="print-head"><span><b>#</b> ${STORIES[n].title}</span><small>FILE / ${num(n)}</small></div>`}</div>`
+ const stories=L.all()
+ if(repaint!==true||home.next==null){
+  home.next=data.active?.id??(!data.seen.length?0:nextId())
+  home.feed=shuffle(stories.filter(s=>s.id!==home.next)).slice(0,10).map(s=>s.id)
+ }
+ const hero=home.next
+ const headlines=home.feed.map(id=>`<span><i>◆</i> #${stories[id].tags[0]}#</span>`).join('')
+ const cards=(n,cls='')=>`<div class="polaroid ${cls}">${picture(n)}${cls?'':`<i class="tape"></i>${stamp(t('独家爆料','EXCLUSIVE'))}<div class="print-head"><span><b>#</b> ${stories[n].title}</span><small>FILE / ${num(n)}</small></div>`}</div>`
  view.innerHTML=`<section class="page menu">
  <div class="menu-back">${picture(hero)}</div>
- <header class="home-head"><div class="press-head"><div class="brand"><b>LIVE</b> 午夜娱乐快报</div>
- <button type="button" class="watch-trailer" data-a="trailer">${ic('play')}观看宣传片<small>00:30</small></button></div>${tools()}</header>
+ <header class="home-head"><div class="press-head"><div class="brand"><b>LIVE</b> ${t('午夜娱乐快报','Midnight Scoop')}</div>
+ <button type="button" class="watch-trailer" data-a="trailer">${ic('play')}${t('观看宣传片','Watch Trailer')}<small>00:30</small></button></div>${tools()}</header>
  <div class="scrap">${cards((hero+1)%20,'back')}${cards((hero+2)%20,'mid')}${cards(hero)}</div>
  <div class="menu-copy">${logo(1.5,false)}
- <div class="subline">今晚，又是谁的房子塌了？</div>
- ${btn('start',(data.active?'继续公关':'开始挑战')+ic('arrow'),'play','cta')}
- <div class="mini-row">${btn('library','吃瓜档案','folder','mini')}${btn('stats','公关战绩','bars','mini')}${btn('ends','结局图鉴','trophy','mini')}</div></div>
- <div class="menu-meta">${data.active?'上次进度  ·  回合 '+g.round+' / 5':'五回合内  ·  把黑热搜压到 30% 以下'}</div>
- <div class="ticker"><strong>${ic('bolt')} 热搜快讯</strong><div class="roll"><div class="line"><div>${headlines}</div><div aria-hidden="true">${headlines}</div></div></div></div>
+ <div class="subline">${t('今晚，又是谁的房子塌了？','Whose career is on fire tonight?')}</div>
+ ${btn('start',(data.active?t('继续公关','Resume'):t('开始挑战','Start Game'))+ic('arrow'),'play','cta')}
+ <div class="mini-row">${btn('library',t('吃瓜档案','Cases'),'folder','mini')}${btn('stats',t('公关战绩','My Stats'),'bars','mini')}${btn('ends',t('结局图鉴','Endings'),'trophy','mini')}</div></div>
+ <div class="menu-meta">${data.active?t('上次进度  ·  回合 ','Saved game  ·  Round ')+g.round+' / 5':t('五回合内  ·  把黑热搜压到 30% 以下','Get the heat below 30% in five rounds.')}</div>
+ <div class="ticker"><strong>${ic('bolt')} ${t('热搜快讯','Trending')}</strong><div class="roll"><div class="line"><div>${headlines}</div><div aria-hidden="true">${headlines}</div></div></div></div>
  </section>`
- if(!first)fxFlash()
+ if(!first&&repaint!==true)fxFlash()
  first=false
+ fitType()
 }
+
 function fresh(id){
  refresh()
  mode='game'
@@ -1755,118 +3162,144 @@ function resume(){
  refresh();mode='game';g=data.active
  A.scene('game');A.heat(g.heat);A.play('shutter');board();fxFlash()
 }
-const hearts=['沸','热','新']
 function bubble(txt,i){
  return `<div class="bubble ${txt.length>12?'tight':txt.length>10?'long':''}">${art('a'+i,.9,'')}<span>${txt}</span></div>`
 }
+const money=n=>t(n+'万',n?'¥'+n*10+'K':'¥0')
 function stickerText(){
- if(g.clue===2)return '物证已公开'
- if(g.clue===1)return g.round===1?'物证已锁定 · 下回合可用':(g.money>=3?'公开物证 · 3万 / 降26点':'物证已锁定 · 预算不足')
- return '放大找线索'
+ if(g.clue===2)return t('物证已公开','Proof published')
+ if(g.clue===1)return g.round===1?t('物证已锁定 · 下回合可用','Proof ready next round'):(g.money>=3?t('公开物证 · 3万 / 降26点','Publish proof · ¥30K / −26'):t('物证已锁定 · 预算不足','Proof found · Low funds'))
+ return t('放大找线索','Inspect photo')
 }
 function choose(c,i){
- const cost=R.price(g,i),lock=cost>g.money, t=R.profile(g,i),title=lock?'预算不足':`预计降温 ${t.min}–${t.max} 点　·　反噬概率 ${R.chance(g,i)}%　·　Drama ${signed(t.drama)}`
- return `<button class="choice c${i} ${t.amp?'amped':''}" data-a="play" data-v="${i}" ${lock?'disabled':''} title="${title}" aria-label="${i+1}，${c[0]}，${c[1]}，${cost}万，${title}">
- <span class="choice-body"><span class="prop">${art('p'+i,.965,'')}${t.amp?'<b class="amp">涨跌 +8</b>':''}</span>
+ const cost=R.price(g,i),lock=cost>g.money,p=R.profile(g,i)
+ const low=t('预算不足','Low funds')
+ const title=lock?low:t(`预计降温 ${p.min}–${p.max} 点　·　反噬概率 ${R.chance(g,i)}%　·　Drama ${signed(p.drama)}`,`Heat −${p.min} to −${p.max} · Backfire chance ${R.chance(g,i)}% · Drama ${signed(p.drama)}`)
+ const risk=lock?low:t(p.name,['Low risk','Medium risk','Very high risk'][i])
+ const price=cost?money(cost):t('免费','Free')
+ return `<button class="choice c${i} ${p.amp?'amped':''}" data-a="play" data-v="${i}" ${lock?'disabled':''} title="${title}" aria-label="${[i+1,c[0],c[1],price,title].join(t('，',', '))}">
+ <span class="choice-body"><span class="prop">${art('p'+i,.965,'')}${p.amp?'<b class="amp">'+t('涨跌 +8','Boost +8')+'</b>':''}</span>
  <span class="choice-copy"><strong class="choice-title">${c[0]}</strong><span class="desc ${c[1].length>11?'small':''}">${c[1]}</span>
- <span class="cost"><span class="money">${art('cash',.74)}${cost?cost+'万':'免费'}</span>
- <span class="risk">${lock?'预算不足':t.name}</span></span></span></span></button>`
+ <span class="cost"><span class="money">${art('cash',.74)}${price}</span>
+ <span class="risk">${risk}</span></span></span></span></button>`
 }
+
+// Keep a rotating comment's group and line number when the language changes.
+let liveComments=[]
 function switchComments(){
  if(busy||modal||mode!=='game'||quiet()||document.hidden)return
- const msgs=R.chatter[+(g.heat>=70)],i=R.trait(g)?0:cycle++%2,bar=$('.bubbles')
+ const group=+(g.heat>=70),msgs=L.chatter[group],i=R.trait(g)?0:cycle++%2,bar=$('.bubbles')
  if(!bar)return
  const rows=[...bar.children],next=R.pick(msgs.filter(m=>!bar.textContent.includes(m)))
+ liveComments[i]=[group,msgs.indexOf(next)]
  rows[i].outerHTML=bubble(next,i)
  bar.children[i].classList.add('arrive')
+ fitType()
 }
-function board(){
- const s=STORIES[g.id],z=g.log[g.log.length-1],[label,desc]=R.incident(g)
- let comments=z?[g.round===2?CHAT[g.id][z.i]:g.round>=4?AFTER[g.id][g.round-4]:z.note,R.pick(R.chatter[+z.bad])]:s.chat
- const actor=R.trait(g)
- const alert=g.heat>=85, photo0=!g.id&&g.round===1
+function board(repaint=false){
+ const s=L.all()[g.id], z=L.entry(g,g.log[g.log.length-1]),[label,desc]=L.news(g)
+ const chat=L.en?CHAT_EN:CHAT,after=L.en?AFTER_EN:AFTER
+ if(!repaint){
+  cycle=0
+  liveComments=z?[null,[+z.bad,Math.floor(Math.random()*L.chatter[+z.bad].length)]]:[]
+ }
+ const base=z?[g.round===2?chat[g.id][z.i]:g.round>=4?after[g.id][g.round-4]:z.note,'']:s.chat
+ const comments=base.map((text,i)=>{
+  const line=liveComments[i]
+  return line?L.chatter[line[0]][line[1]]:text
+ })
+ const actor=R.trait(g),hearts=L.en?['VIRAL','HOT','NEW']:['沸','热','新']
+ const alert=g.heat>=85,photo0=!L.en&&!g.id&&g.round===1
  view.innerHTML=`<section class="page game ${alert?'critical':''}">
- <header class="top"><div class="case"><button class="return" data-a="home" title="主菜单 · 自动存档">${ic('home')} 危机 ${num(g.id)} · ${s.name}</button><i class="divider"></i><span class="round">回合 <span class="num"><em class="gold">${g.round}</em>/5</span></span></div>
+ <header class="top"><div class="case"><button class="return" data-a="home" title="${t('主菜单 · 自动存档','Main menu · Progress saved')}">${ic('home')} <span>${t('危机','Case')} ${num(g.id)} · ${s.name}</span></button><i class="divider"></i><span class="round">${t('回合','Round')} <span class="num"><em class="gold">${g.round}</em>/5</span></span></div>
  ${logo()}
  <div class="g-metrics">
- <button class="stat" data-a="history" title="查看本局记录">${art('cash',.93)}<span><b>公关预算</b><span class="num gold">¥${(g.money*10000).toLocaleString('en-US')}</span></span></button>
+ <button class="stat" data-a="history" title="${t('查看本局记录','Review your moves')}">${art('cash',.93)}<span><b>${t('公关预算','PR Budget')}</b><span class="num gold">¥${(g.money*10000).toLocaleString('en-US')}</span></span></button>
  <i class="divider"></i>
- <button class="stat" data-a="risk" title="查看当前方案的风险与效果"><span><b>Drama 指数</b><span class="num red">${g.drama}% ${art('flame')}</span></span></button>
+ <button class="stat" data-a="risk" title="${t('查看当前方案的风险与效果','Compare risks and effects')}"><span><b>${t('Drama 指数','Drama')}</b><span class="num red">${g.drama}% ${art('flame')}</span></span></button>
  ${tools('game')}</div></header>
  <section class="slab">
  <div class="news"><div class="headline">${art('siren',.92,'feather alert')}<span class="breaking">${label}</span><strong class="metal">${s.title}</strong></div>
  <div class="lead ${desc.length>27?'long':''}">${desc}</div>
- <button class="photo" data-a="inspect" aria-label="查看${s.star}的现场照片，${stickerText()}">
+ <button class="photo" data-a="inspect" aria-label="${t('查看'+s.star+'的现场照片，','Inspect the photo of '+s.star+'. ')}${stickerText()}">
  ${picture(g.id,photo0)}
- ${photo0?'':`<span class="camera"><span class="rec"><i class="dot"></i> REC　02:${pad((17+4*g.id+g.round)%60)}:36</span></span>${stamp(alert?'即将引爆':g.round===1?'热搜预警':'独家追踪')}`}
+ ${photo0?'':`<span class="camera"><span class="rec"><i class="dot"></i> REC　02:${pad((17+4*g.id+g.round)%60)}:36</span></span>${stamp(alert?t('即将引爆','CRITICAL'):g.round===1?t('热搜预警','TRENDING'):t('独家追踪','EXCLUSIVE'))}`}
  <span class="photo-action ${g.clue?'found':''}">${ic(g.clue?'check':'search')}<span>${stickerText()}</span></span></button>
  </div>
- <aside class="monitor"><div class="bubbles">${actor?bubble(comments[0],0)+btn('risk',actor[1],'bolt','boost'):comments.map(bubble).join('')}</div>
- <div class="heatbox"><div class="hot-label">黑热搜进度 <span class="num" id="heat">${g.heat}%</span><small class="num">100% 爆</small></div>
- <div class="gauge" role="meter" aria-label="黑热搜" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${g.heat}"><i class="fill" style="width:${g.heat}%"></i></div>
- <div class="target">${ic('target')} 目标　压到 <b class="num gold">30%</b> 以下 ${z?`<button data-a="history" class="change ${z.bad?'red':'green'}">${z.name} ${signed(z.delta)} ↗</button>`:''}</div></div>
- <div class="ranking"><div class="rank-title">${art('fire',.88)} 实时热搜榜 <small><i class="dot"></i>LIVE</small></div>
- <div class="trends">${R.trends(g).map((t,i)=>`<div class="tagline ${t.main?'active':''}"><i class="num n${i+1}">${i+1}</i><span>#${t.tag}#</span><b class="temp${i}">${hearts[i]}</b><span class="num pct temp${i}">${t.heat}%</span></div>`).join('')}</div></div></aside>
+ <aside class="monitor"><div class="bubbles">${actor?bubble(comments[0],0)+btn('risk',t(actor[1],L.interventions[STORIES[g.id].star]),'bolt','boost'):comments.map(bubble).join('')}</div>
+ <div class="heatbox"><div class="hot-label">${t('黑热搜进度','Scandal Heat')} <span class="num" id="heat">${g.heat}%</span><small class="num">${t('100% 爆','100% FAIL')}</small></div>
+ <div class="gauge" role="meter" aria-label="${t('黑热搜','Scandal heat')}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${g.heat}"><i class="fill" style="width:${g.heat}%"></i></div>
+ <div class="target">${ic('target')} ${t('目标　压到','Goal · Below')} <b class="num gold">30%</b> ${t('以下','')} ${z?`<button data-a="history" class="change ${z.bad?'red':'green'}">${z.name} ${signed(z.delta)} ↗</button>`:''}</div></div>
+ <div class="ranking"><div class="rank-title">${art('fire',.88)} ${t('实时热搜榜','Trending Now')} <small><i class="dot"></i>LIVE</small></div>
+ <div class="trends">${L.trends(g).map((item,i)=>`<div class="tagline ${item.main?'active':''}"><i class="num n${i+1}">${i+1}</i><span>#${item.tag}${t('#','')}</span><b class="temp${i}">${hearts[i]}</b><span class="num pct temp${i}">${item.heat}%</span></div>`).join('')}</div></div></aside>
  </section>
- <div class="decisions">${R.options(g).map(choose).join('')}</div></section>`
- clearInterval(interval);cycle=0;interval=setInterval(switchComments,5200)
- $('#live').textContent=`${s.title}，第${g.round}回合，黑热搜${g.heat}%，${desc}`
+ <div class="decisions">${L.options(g).map(choose).join('')}</div></section>`
+ clearInterval(interval);interval=setInterval(switchComments,5200)
+ $('#live').textContent=t(`${s.title}，第${g.round}回合，黑热搜${g.heat}%，${desc}`,`${s.title}. Round ${g.round}. Heat ${g.heat}%. ${desc}`)
+ fitType()
 }
-
 
 function pop(id,title,body,cls=''){
  if(!modal)focusBefore=document.activeElement
  modal=id;view.inert=true
- dialog.innerHTML=`<div class="shade" data-a="dismiss"><section class="window ${cls}" role="dialog" aria-modal="true" aria-label="${title}" tabindex="-1"><header class="wh"><h2>${title}</h2>${tool('close','关闭','close')}</header><div class="wc">${body}</div></section></div>`
+ dialog.innerHTML=`<div class="shade" data-a="dismiss"><section class="window ${cls}" role="dialog" aria-modal="true" aria-label="${title}" tabindex="-1"><header class="wh"><h2>${title}</h2><div class="tools">${languageButton()}${tool('close',t('关闭','Close'),'close')}</div></header><div class="wc">${body}</div></section></div>`
  $('.window').focus({preventScroll:true})
 }
 function close(){
- modal='';dialog.replaceChildren();view.inert=false
+ modal='';dialog.textContent='';view.inert=false
  if(focusBefore?.isConnected)focusBefore.focus({preventScroll:true})
 }
-function warn(msg,action,val=0){
- pop('warn','确认操作',`<p class="warnmsg">${msg}</p><div class="actionrow">${btn('close','取消')}${btn(action,'确认','check','cta',val)}</div>`,'narrow')
+function warn(action,val=0){
+ const name=L.all()[action==='fresh'?val:g.id].name
+ const msg=action==='fresh'?t('切换事件会结束当前挑战。要进入「'+name+'」吗？','Switch to “'+name+'”? This will end your current game.'):t('重开「'+name+'」？本局进度和预算将重置。','Restart “'+name+'”? You’ll lose progress on this case and reset the budget.')
+ pop('warn',t('确认操作','Are you sure?'),`<p class="warnmsg">${msg}</p><div class="actionrow">${btn('close',t('取消','Cancel'))}${btn(action,t('确认','Confirm'),'check','cta',val)}</div>`,'narrow')
 }
 function library(){
- const cards=[...STORIES].sort((a,b)=>num(a.id)-num(b.id)).map(s=>`<button class="tile" data-a="goto" data-v="${s.id}">
+ const cards=[...L.all()].sort((a,b)=>num(a.id)-num(b.id)).map(s=>`<button class="tile" data-a="goto" data-v="${s.id}">
  <span class="thumb">${picture(s.id)}<span class="fileid">#${num(s.id)}</span>
- ${data.cleared.includes(s.id)?'<span class="tag done">已通关</span>':data.active?.id===s.id?'<span class="tag">进行中</span>':data.seen.includes(s.id)?'<span class="tag">再挑战</span>':''}</span>
+ ${data.cleared.includes(s.id)?'<span class="tag done">'+t('已通关','Solved')+'</span>':data.active?.id===s.id?'<span class="tag">'+t('进行中','In progress')+'</span>':data.seen.includes(s.id)?'<span class="tag">'+t('再挑战','Retry')+'</span>':''}</span>
  <strong>${s.name}</strong><small>${s.star} · ${s.role}</small></button>`).join('')
- pop('library','吃瓜档案　'+data.cleared.length+' / 20 已通关',`<div class="grid-archive">${cards}</div>`,'wide')
+ pop('library',t('吃瓜档案　','Case Files · ')+data.cleared.length+t(' / 20 已通关',' / 20 solved'),`<div class="grid-archive">${cards}</div>`,'wide')
 }
 function stats(){
- const blocks=[['处理事件',data.played],['成功通关',data.wins],['胜率',data.played?Math.round(100*data.wins/data.played)+'%':'—'],['最高连胜',data.best],['发现物证',data.clues.length+' / 20'],['收集结局',data.ends.length+' / 12']]
- pop('stats','公关战绩',`<div class="numbers">${blocks.map(([n,v])=>`<div><b class="num gold">${v}</b>${n}</div>`).join('')}</div>
- <div class="note">${saved?'档案保存在当前浏览器中。':'此浏览器暂时无法保存记录，当前进度仅在本次打开时有效。'}</div>
- <div class="actionrow">${btn('library','吃瓜档案','folder')}${btn('ends','结局图鉴','trophy','cta')}</div>`)
+ const blocks=[[t('处理事件','Cases played'),data.played],[t('成功通关','Wins'),data.wins],[t('胜率','Win rate'),data.played?Math.round(100*data.wins/data.played)+'%':'—'],[t('最高连胜','Best streak'),data.best],[t('发现物证','Clues found'),data.clues.length+' / 20'],[t('收集结局','Endings'),data.ends.length+' / 12']]
+ pop('stats',t('公关战绩','My Stats'),`<div class="numbers">${blocks.map(([n,v])=>`<div><b class="num gold">${v}</b>${n}</div>`).join('')}</div>
+ <div class="note">${saved?t('档案保存在当前浏览器中。','Progress is saved in this browser.'):t('此浏览器暂时无法保存记录，当前进度仅在本次打开时有效。','This browser can’t save your progress. It will last for this session only.')}</div>
+ <div class="actionrow">${btn('library',t('吃瓜档案','Cases'),'folder')}${btn('ends',t('结局图鉴','Endings'),'trophy','cta')}</div>`)
 }
 function endings(){
- pop('ends','结局图鉴　'+data.ends.length+' / 12',`<div class="collection">${R.endings.map(([name,desc,char],id)=>{
+ pop('ends',t('结局图鉴　','Endings · ')+data.ends.length+' / 12',`<div class="collection">${L.endings.map(([name,desc,char],id)=>{
  const found=data.ends.includes(id)
- return `<div class="badge ${found?'earned':''} ${id>=9?'loss':''}"><b>${found?char:ic('lock')}</b><div><strong>${found?name:'未解锁 · '+pad(id+1)}</strong><small>${desc}</small></div></div>`}).join('')}</div>`,'wide')
+ return `<div class="badge ${found?'earned':''} ${id>=9?'loss':''}"><b>${found?char:ic('lock')}</b><div><strong>${found?name:t('未解锁 · ','Locked · ')+pad(id+1)}</strong><small>${desc}</small></div></div>`}).join('')}</div>`,'wide')
 }
 function help(){
- pop('help','公关手册 · 玩法与设置',`<div class="manual">
- <p><b>五回合救场</b>每局预算 24 万。把黑热搜压到 <strong class="gold">30% 以下</strong>立即过关。热度到 <strong class="red">100%</strong> 或第五回合仍未达标，公关失败。</p>
+ const manual=t(`<p><b>五回合救场</b>每局预算 24 万。把黑热搜压到 <strong class="gold">30% 以下</strong>立即过关。热度到 <strong class="red">100%</strong> 或第五回合仍未达标，公关失败。</p>
  <p><b>三选一</b>点击卡片立即执行。越冒险，省钱越多、降温越猛，反噬时涨得也越快。Drama 越高越易翻车。达到 80% 后，艺人可能让一张牌的涨跌幅都加 8 点。</p>
  <p><b>隐藏方案</b>放大现场照，点中关键细节。第二回合起可花 3 万公开物证，必降 26 点，每局一次。</p>
- <p><b>查看详情</b>点公关预算查记录，点 Drama 看风险，点小房子回主菜单。键盘 1 / 2 / 3 出牌，空格查照片，Esc 返回。</p>
- </div>
- <div class="actionrow setting">${btn('sound',data.mute?'声音已关':'声音已开',data.mute?'muted':'audio')}${btn('motion',data.motion?'动效已开':'动效已关','bolt')}${document.fullscreenEnabled||document.webkitFullscreenEnabled?btn('fullscreen','全屏','expand'):''}${btn('close','明白了','check','cta')}</div>
- <div class="note">人物与事件均为虚构　·　单机离线版</div>`,'help')
+ <p><b>查看详情</b>点公关预算查记录，点 Drama 看风险，点小房子回主菜单。键盘 1 / 2 / 3 出牌，空格查照片，Esc 返回。</p>`,
+ `<p><b>Your goal</b>You have ¥240,000 and five rounds. Get scandal heat <strong class="gold">below 30%</strong> to win. You lose if it hits <strong class="red">100%</strong> or you run out of rounds.</p>
+ <p><b>Play a card</b>Tap a card to act. Riskier moves cost less but swing the heat more. Higher Drama makes a backfire likelier. At 80% Drama, your star may boost one card’s effect by 8 points in either direction.</p>
+ <p><b>Find proof</b>Open the photo and tap the clue. From round two, spend ¥30,000 to publish it for a guaranteed 26-point drop, once per game.</p>
+ <p><b>Controls</b>Tap Budget for your history, Drama for the odds, or the house for the menu. Press 1, 2 or 3 to play, Space to inspect the photo and Esc to go back.</p>`)
+ pop('help',t('公关手册 · 玩法与设置','How to Play & Settings'),`<div class="manual">${manual}</div>
+ <div class="actionrow setting">${btn('sound',data.mute?t('声音已关','Sound off'):t('声音已开','Sound on'),data.mute?'muted':'audio')}${btn('motion',data.motion?t('动效已开','Motion on'):t('动效已关','Motion off'),'bolt')}${document.fullscreenEnabled||document.webkitFullscreenEnabled?btn('fullscreen',t('全屏','Full screen'),'expand'):''}${btn('close',t('明白了','Got it'),'check','cta')}</div>
+ <div class="note">${t('人物与事件均为虚构　·　单机离线版','All characters and events are fictional. Your data stays on this device.')}</div>`,'help')
 }
 function risk(){
- const rows=R.options(g).map(([name],i)=>{
- const t=R.profile(g,i)
- return `<div class="row riskline ${t.amp?'gold':''}"><b class="gold">${name}</b><span>降温 ${t.min}–${t.max} 点</span><span>涨 ${t.loss.join('–')} 点</span><span>反噬 ${R.chance(g,i)}%</span><span>Drama ${signed(t.drama)}</span></div>`
+ const opts=L.options(g),actor=R.trait(g)
+ const rows=opts.map(([name],i)=>{
+ const p=R.profile(g,i)
+ return `<div class="row riskline ${p.amp?'gold':''}"><b class="gold">${name}</b><span>${t('降温 ','Cool ')}${p.min}–${p.max}${t(' 点','')}</span><span>${t('涨 ','Rise ')}${p.loss.join('–')}${t(' 点','')}</span><span>${t('反噬 ','Risk ')}${R.chance(g,i)}%</span><span>Drama ${signed(p.drama)}</span></div>`
  }).join('')
- pop('risk','方案评估　Drama '+g.drama+'%',`${rows}<p class="note">成功时降低热度。反噬时热度反涨，Drama 另加 7 点。<br>${R.trait(g)?R.trait(g)[1]+'，本次「'+R.options(g)[R.trait(g)[0]][0]+'」的涨跌幅各加 8 点，已计入上表。':'点选低风险方案有助降低 Drama 指数。'}<br>首回合有保护，最高涨至 98%。</p><div class="actionrow">${btn('close','回到现场','back','cta')}</div>`)
+ const detail=actor?t(actor[1]+'，本次「'+opts[actor[0]][0]+'」的涨跌幅各加 8 点，已计入上表。',L.interventions[STORIES[g.id].star]+'. The extra 8 points in either direction for “'+opts[actor[0]][0]+'” are included above.'):t('点选低风险方案有助降低 Drama 指数。','Low-risk moves help bring Drama down.')
+ pop('risk',t('方案评估　Drama ','Risk Report · Drama ')+g.drama+'%',`${rows}<p class="note">${t('成功时降低热度。反噬时热度反涨，Drama 另加 7 点。','Success cools the scandal. A backfire raises heat and adds 7 more Drama.')}<br>${detail}<br>${t('首回合有保护，最高涨至 98%。','Heat is capped at 98% in the first round.')}</p><div class="actionrow">${btn('close',t('回到现场','Back to Case'),'back','cta')}</div>`)
 }
 function history(){
- pop('history','现场复盘 · '+STORIES[g.id].name,`<p class="note">初始热度 ${g.initial}%　•　剩余预算 ${g.money} 万　•　Drama ${g.drama}%</p>
- ${g.log.map(e=>`<div class="hist"><div class="row"><b>${e.round}　${e.name}</b><span>${e.cost} 万</span><span class="${e.bad?'red':'green'}">${e.before}% → ${e.after}%</span></div><small>${e.desc}　${e.note}${e.amp?'（艺人介入）':''}</small></div>`).join('')||'<p class="note">尚未采取行动。选一张方案卡，看看事情怎么发展。</p>'}
- <div class="actionrow">${btn('close','返回','back','cta')}</div>`)
+ pop('history',t('现场复盘 · ','Recap · ')+L.all()[g.id].name,`<p class="note">${t('初始热度 ','Starting heat ')}${g.initial}%　•　${t('剩余预算 ','Budget ')}${money(g.money)}　•　Drama ${g.drama}%</p>
+ ${g.log.map(z=>{const e=L.entry(g,z);return `<div class="hist"><div class="row"><b>${e.round}　${e.name}</b><span>${money(e.cost)}</span><span class="${e.bad?'red':'green'}">${e.before}% → ${e.after}%</span></div><small>${e.desc}　${e.note}${e.amp?t('（艺人介入）',' (Star boost)'):''}</small></div>`}).join('')||'<p class="note">'+t('尚未采取行动。选一张方案卡，看看事情怎么发展。','No moves yet. Pick a card to see what happens.')+'</p>'}
+ <div class="actionrow">${btn('close',t('返回','Back'),'back','cta')}</div>`)
 }
+
 const evidence=[
  [66,66,'她抱着什么？'],[14,86,'话筒落到哪里了？'],[86,46,'大包里面露出了什么？'],[77,30,'哪位前辈没有眨眼？'],
  [49,86,'裙摆上沾到了什么？'],[87,33,'谁也在话筒旁边？'],[53,75,'两部手机之间摆着什么？'],[89,46,'留意他身后的黄色箱子。'],
@@ -1875,31 +3308,33 @@ const evidence=[
  [77,69,'甲板上有什么？'],[56,69,'行李箱上挂着一双什么鞋？'],[80,78,'谁在旁边等着开饭？'],[52,54,'咬开的缺口里是什么颜色？']
 ]
 function inspect(hint=false){
- const s=STORIES[g.id],[x,y,question]=evidence[g.id],found=g.clue!==0,can=g.clue===1&&g.round>=2&&g.money>=3
- const action=can?btn('play','公开物证 · 3万','bolt','cta',3):''
- const detail=found?s.clue:'点出照片中的关键细节，解锁第四种公关方案。'
- pop('inspect','现场取证 · '+s.star+'　'+s.role,`<div class="investigate">
- <button class="evidence" data-a="mark" aria-label="查找线索，${question}">${picture(g.id)}
+ const s=L.all()[g.id],[x,y,q]=evidence[g.id],question=t(q,L.questions[g.id]),found=g.clue!==0,can=g.clue===1&&g.round>=2&&g.money>=3
+ const action=can?btn('play',t('公开物证 · 3万','Publish · ¥30K'),'bolt','cta',3):''
+ const detail=found?s.clue:t('点出照片中的关键细节，解锁第四种公关方案。','Tap the key detail in the photo to unlock a fourth move.')
+ const note=!found?t('点击对应位置进行调查，不消耗回合。','Investigating won’t cost a turn.'):g.clue===2?t('已使用过本局的隐藏方案。','You’ve used your evidence in this case.'):g.round===1?t('第二回合起，可花 3 万公开物证，必降 26 点。','From round two, publish for ¥30K to cut heat by 26 points.'):g.money<3?t('预算不足 3 万，暂时无法公开物证。','You need ¥30K to publish this.'):t('占用一次行动，必降 26 点，Drama 降 24 点。','Costs one turn. Heat drops by 26 and Drama by 24, guaranteed.')
+ pop('inspect',t('现场取证 · ','Investigate · ')+s.star+'　'+s.role,`<div class="investigate">
+ <button class="evidence" data-a="mark" aria-label="${t('查找线索，','Find the clue. ')}${question}">${picture(g.id)}
  <i class="spot ${found?'fixed':hint?'hint':''}" style="left:${x}%;top:${y}%"></i></button>
- <div class="clues"><small class="eyebrow">${found?'已取证':'独家原图'}　/　${num(g.id)}</small>
- <h3>${found?'发现关键线索':question}</h3>
+ <div class="clues"><small class="eyebrow">${found?t('已取证','EVIDENCE'):t('独家原图','EXCLUSIVE')}　/　${num(g.id)}</small>
+ <h3>${found?t('发现关键线索','Clue found'):question}</h3>
  <p>${detail}</p>
- <div class="note">${!found?'点击对应位置进行调查，不消耗回合。':g.clue===2?'已使用过本局的隐藏方案。':g.round===1?'第二回合起，可花 3 万公开物证，必降 26 点。':g.money<3?'预算不足 3 万，暂时无法公开物证。':'占用一次行动，必降 26 点，Drama 降 24 点。'}</div>
- <div class="clue-actions">${!found?btn('hint','给点提示','search'):action}${btn('close','返回现场','back')}</div></div></div>`,'wide lens')
+ <div class="note">${note}</div>
+ <div class="clue-actions">${!found?btn('hint',t('给点提示','Hint'),'search'):action}${btn('close',t('返回现场','Back'),'back')}</div></div></div>`,'wide lens')
 }
+
 function mark(ev,el){
  if(g.clue)return
  const [x,y]=evidence[g.id],rect=el.getBoundingClientRect()
  const dx=(ev.clientX-rect.left)*100/rect.width-x,dy=(ev.clientY-rect.top)*100/rect.height-y
  if(ev.detail===0||Math.hypot(dx,dy*.68)<13 || (g.id===0&&Math.hypot(dx-15,dy+32)<14)){
-  g.clue=1;unique(data.clues,g.id);save();A.play('clue');vib(30);board();inspect()
+  g.clue=1;unique(data.clues,g.id);save();A.play('clue');vib(30);board(true);inspect()
  }else{
-  $('.spot').classList.add('hint');notify('再靠近闪光的位置一点')
+  $('.spot').classList.add('hint');notify(t('再靠近闪光的位置一点','Try closer to the glowing spot.'))
  }
 }
 function play(i){
  if(mode!=='game'||busy||g.end!==-1)return
- const e=R.act(g,i);if(!e)return
+ const e=L.entry(g,R.act(g,i));if(!e)return
  close();busy=true
  clearInterval(interval);view.inert=true
  if(g.end>=0){
@@ -1923,69 +3358,105 @@ function play(i){
  }
  requestAnimationFrame(count)
  if(e.bad) $('.slab').classList.add('quake')
- let fxtext=e.bad?'反噬':i===3?'实锤':i===2?'反转':'降温'
+ let fxtext=e.bad?t('反噬','Backfire'):i===3?t('实锤','Proven'):i===2?t('反转','Plot twist'):t('降温','Cooling off')
  fx.innerHTML=`<div class="popscore ${e.bad?'bad':''}"><span>${e.name} · ${fxtext}</span><strong>${signed(e.delta)}</strong><small>${e.note}</small></div>`
  if(i===2||e.bad||i===3){
   fxFlash(e.bad)
-  const crowd=shuffle(R.chatter[+e.bad])
+  const crowd=shuffle(L.chatter[+e.bad])
   for(let j=0;j<(g.drama>75?5:3);j++)fx.insertAdjacentHTML('beforeend',`<span class="fly" style="top:${15+j*14}%;animation-delay:${.084*j}s">${crowd[j]}</span>`)
  }
  A.play(e.bad?'rise':'drop')
  if(g.heat>=85)A.play('danger')
  stagetime=setTimeout(()=>{
-  fx.replaceChildren();busy=false;view.inert=false
+  fx.textContent='';busy=false;view.inert=false
   if(g.end>=0)return result()
   board()
   if(g.round===3||hot)A.play('twist');else A.play('ping')
   $('.lead').classList.add('arrive');$('.trends').classList.add('arrive');$('.decisions').classList.add('deal')
  },quiet()?600:1380)
 }
-function result(){
+function result(repaint=false){
  refresh();mode='result'
- const won=isWin(g),s=STORIES[g.id],[title]=R.endings[g.end]
- A.scene(won?'win':'lose');A.play(won?'win':'lose')
- vib(won?[30,30,30]:[120,70,80])
+ const won=isWin(g),s=L.all()[g.id],[title]=L.endings[g.end]
+ if(!repaint){
+  A.scene(won?'win':'lose');A.play(won?'win':'lose')
+  vib(won?[30,30,30]:[120,70,80])
+  setTimeout(()=>{if(mode==='result')A.play('stamp')},420)
+ }
  view.innerHTML=`<section class="page outcome ${won?'victory':'defeat'}">
- <header class="home-head"><button class="brand" data-a="home">${ic('home')} 主菜单</button>${logo(.85)}${tools()}</header>
+ <header class="home-head"><button class="brand" data-a="home">${ic('home')} ${t('主菜单','Menu')}</button>${logo(.85)}${tools()}</header>
  <div class="paper">
- <div class="result-img">${picture(g.id)}${stamp(won?'公关成功':g.end===11?'时间耗尽':'全网引爆')}<div class="caption">#${s.tags[0]}#</div></div>
- <div class="report"><div class="eyebrow">${won?'热搜已压下':'危机未平息'}　/　结局 ${pad(g.end+1)}　·　${s.name}</div>
+ <div class="result-img">${picture(g.id)}${stamp(won?t('公关成功','SUCCESS'):g.end===11?t('时间耗尽','TIME’S UP'):t('全网引爆','VIRAL'))}<div class="caption">#${s.tags[0]}#</div></div>
+ <div class="report"><div class="eyebrow">${won?t('热搜已压下','CRISIS AVERTED'):t('危机未平息','CRISIS UNRESOLVED')}　/　${t('结局','ENDING')} ${pad(g.end+1)}　·　${s.name}</div>
  <h1>${title}</h1>
  <div class="story">${won?s.finish:s.fail}</div>
- <div class="answer"><b>幕后真相</b>${s.truth}</div>
- <div class="summary"><span>黑热搜<b class="${won?'green':'red'}">${g.initial}% → ${g.heat}%</b></span><span>剩余预算<b>${g.money} 万</b></span><span>用时<b>${g.round} 回合</b></span></div></div></div>
- <div class="actionrow result-btns">${btn('history','本局复盘','news')}${btn('poster','保存战报','save')}${btn('replay','再来一次','restart')}${btn('next','下一场危机','arrow','cta')}</div>
+ <div class="answer"><b>${t('幕后真相','The real story')}</b>${s.truth}</div>
+ <div class="summary"><span>${t('黑热搜','Heat')}<b class="${won?'green':'red'}">${g.initial}% → ${g.heat}%</b></span><span>${t('剩余预算','Budget left')}<b>${money(g.money)}</b></span><span>${t('用时','Rounds')}<b>${g.round}${t(' 回合',' / 5')}</b></span></div></div></div>
+ <div class="actionrow result-btns">${btn('history',t('本局复盘','Recap'),'news')}${btn('poster',t('保存战报','Save Report'),'save')}${btn('replay',t('再来一次','Retry'),'restart')}${btn('next',t('下一场危机','Next Case'),'arrow','cta')}</div>
  </section>`
- setTimeout(()=>{if(mode==='result')A.play('stamp')},420)
+ fitType()
 }
-let posterUrl=''
-async function poster(){
- const cur=g
- A.play('shutter')
+let posterUrl='',posterRequest=0
+async function poster(repaint=false){
+ const cur=g,english=L.en,request=++posterRequest
+ if(repaint!==true)A.play('shutter')
  try{
   const blob=await makePoster(cur)
-  if(mode!=='result'||cur!==g)return
+  if(mode!=='result'||cur!==g||request!==posterRequest||english!==L.en||modal)return
   if(posterUrl)URL.revokeObjectURL(posterUrl)
   posterUrl=URL.createObjectURL(blob)
-  pop('poster','本局战报',`<div class="poster-preview"><img src="${posterUrl}" alt="娱乐头版战报"><div><div class="eyebrow">深夜娱报 · ${STORIES[cur.id].name}</div><h3>${R.endings[cur.end][0]}</h3><p class="note">图片已在本地生成。手机上也可以长按图片保存。</p><a class="cta" href="${posterUrl}" download="热搜压下去-${STORIES[cur.id].name}-${R.endings[cur.end][0]}.png" data-a="download">${ic('save')} 保存 PNG</a></div></div>`,'posterbox')
- }catch{notify('战报未生成，请在完整浏览器中重试')}
+  const name=L.all()[cur.id].name,ending=L.endings[cur.end][0]
+  pop('poster',t('本局战报','Case Report'),`<div class="poster-preview"><img src="${posterUrl}" alt="${t('娱乐头版战报','Front-page case report')}"><div><div class="eyebrow">${t('深夜娱报','Midnight Scoop')} · ${name}</div><h3>${ending}</h3><p class="note">${t('图片已在本地生成。手机上也可以长按图片保存。','Created on this device. On mobile, press and hold the image to save it.')}</p><a class="cta" href="${posterUrl}" download="${t('热搜压下去','Hot Search Firefighter')}-${name}-${ending}.png" data-a="download">${ic('save')} ${t('保存 PNG','Save PNG')}</a></div></div>`,'posterbox')
+ }catch{notify(t('战报未生成，请在完整浏览器中重试','Couldn’t create a report. Try opening the game in your browser.'))}
 }
+
 async function fullscreen(){
  try{
  if(document.fullscreenElement||document.webkitFullscreenElement){if(document.exitFullscreen)await document.exitFullscreen();else document.webkitExitFullscreen()}
  else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen()
  else document.documentElement.webkitRequestFullscreen()
- }catch{notify('此浏览器暂不支持全屏')}
+ }catch{notify(t('此浏览器暂不支持全屏','Full screen is unavailable here.'))}
 }
 function toggleSound(){
  data.mute=!data.mute;save();A.setEnabled(!data.mute)
  const el=$('.tools [data-a="sound"]')
- if(el)el.outerHTML=tool('sound',data.mute?'开启声音':'关闭声音',data.mute?'muted':'audio')
+ if(el)el.outerHTML=tool('sound',data.mute?t('开启声音','Enable audio'):t('关闭声音','Mute audio'),data.mute?'muted':'audio')
  if(modal==='help')help()
  if(!data.mute){A.unlock();A.play('ping')}
- notify(data.mute?'声音已关闭':'声音已开启')
+ notify(data.mute?t('声音已关闭','Sound off'):t('声音已开启','Sound on'))
 }
-// The online build requests one orientation on demand. The offline build uses local Blob URLs.
+// Scale single-line text only when its actual rendered width needs it.
+function fitType(){
+ if(!L.en)return
+ const labels=view.querySelectorAll('.choice-title,.return span,.headline strong,.tagline>span:first-of-type,.bubble span,.print-head>span,.report h1,.target .change')
+ for(const el of labels)el.style.removeProperty('font-size')
+ for(const el of labels){
+  if(el.scrollWidth>el.clientWidth+1&&el.clientWidth){
+   const size=parseFloat(getComputedStyle(el).fontSize)
+   el.style.fontSize=Math.floor(size*(el.clientWidth-4)/el.scrollWidth*10)/10+'px'
+  }
+ }
+}
+window.addEventListener('resize',fitType)
+function switchLanguage(){
+ const panel=modal,scroll=$('.wc')?.scrollTop||0,hint=!!$('.spot.hint')
+ const confirm=$('.window.narrow .cta')?.dataset
+ L.toggle()
+ // Keep the active case, score and hidden clue intact. Never replay a turn.
+ if(mode==='home')home(true)
+ else if(mode==='game')board(true)
+ else result(true)
+ const show={library,stats,ends:endings,help,risk,history,inspect:()=>inspect(hint),warn:()=>warn(confirm.a,Number(confirm.v)),poster:()=>poster(true)}
+ if(panel&&show[panel]){
+  const opener=panel==='inspect'?'inspect':panel==='ends'?'ends':panel==='warn'?(mode==='game'?'restart':'library'):panel
+  view.querySelector('[data-a="'+opener+'"]')?.focus({preventScroll:true})
+  show[panel]()
+  if($('.wc'))$('.wc').scrollTop=scroll
+ }
+ if(!reelOpen)(dialog.querySelector('.lang-toggle')||view.querySelector('.lang-toggle'))?.focus({preventScroll:true})
+}
+
+// Load only the current language and orientation. The offline build uses local Blob URLs.
 const reelKey='hs.pressroom.reel.v1'
 let reelOpen=false
 function reelSeen(){
@@ -2001,21 +3472,22 @@ function openReel(intro){
  A.setEnabled(false)
  const box=document.createElement('dialog')
  box.className='cinema'
- box.setAttribute('aria-label','热搜压下去！游戏宣传片')
  box.innerHTML=`<div class="film-frame">
-   <div class="film-state" role="status">正在接入午夜娱乐快报…</div>
-   <button class="film-go" type="button" hidden>${ic('play')}点击播放</button>
+   <div class="film-state" role="status"></div>
+   <button class="film-go" type="button" hidden></button>
  </div>
  <div class="film-row">
-   <button class="film-pause" type="button" aria-label="暂停">${ic('pause')}</button>
+   <button class="film-pause" type="button"></button>
    <button class="film-sound" type="button"></button>
+   ${languageButton(true)}
    <div class="film-bar" aria-hidden="true"><i></i></div>
    <span class="film-time">00:00</span>
-   <button class="film-skip" type="button">${intro?'跳过片头':'返回菜单'}${ic('arrow')}</button>
+   <button class="film-skip" type="button"></button>
  </div>`
  const find=s=>box.querySelector('.film-'+s)
  const frame=find('frame'),message=find('state'),go=find('go'),pause=find('pause'),audio=find('sound'),skip=find('skip'),bar=find('bar').firstElementChild,elapsed=find('time')
  const viewport=matchMedia('(orientation: portrait)')
+ const sw=box.querySelector('.lang-toggle')
  let muted=intro||data.mute,closed=false,video=null,url='',timer,waiting=false,wanted=true,position=0,changing=false,resumeVisible=false
  document.body.append(box)
  const screen=$('#screen')
@@ -2032,7 +3504,8 @@ function openReel(intro){
   if(closed)return
   closed=true;clearTimeout(timer)
   rememberReel()
-  viewport.removeEventListener('change',orient)
+  if(viewport.removeEventListener)viewport.removeEventListener('change',selectReel)
+  else viewport.removeListener?.(selectReel)
   document.removeEventListener('visibilitychange',visibility)
   window.removeEventListener('pagehide',hide)
   release()
@@ -2040,17 +3513,29 @@ function openReel(intro){
   box.remove();screen.inert=false
   reelOpen=false;A.setEnabled(!data.mute)
   if(!intro)$('[data-a="trailer"]')?.focus({preventScroll:true})
-  if(error)notify('宣传片暂时无法播放，可直接开始游戏')
+  if(error)notify(t('宣传片暂时无法播放，可直接开始游戏','Trailer unavailable. You can still play.'))
  }
  function showSound(){
-  audio.innerHTML=ic(muted?'muted':'audio')+(muted?'开启声音':'静音')
+  audio.innerHTML=ic(muted?'muted':'audio')+(muted?t('开启声音','Sound on'):t('静音','Mute'))
   audio.classList.toggle('silent',muted)
  }
  function showPause(){
   pause.innerHTML=ic(wanted?'pause':'play')
-  pause.setAttribute('aria-label',wanted?'暂停':'播放')
+  pause.setAttribute('aria-label',wanted?t('暂停','Pause'):t('播放','Play'))
   go.hidden=wanted
  }
+ function relabel(){
+  box.setAttribute('aria-label',t('热搜压下去！游戏宣传片','Hot Search Firefighter! Trailer'))
+  message.textContent=t('正在接入午夜娱乐快报…','Tuning in to Midnight Scoop…')
+  go.innerHTML=ic('play')+t('点击播放','Tap to play')
+  skip.innerHTML=(intro?t('跳过片头','Skip'):t('返回菜单','Menu'))+ic('arrow')
+  sw.querySelector('span').textContent=t('EN','中文')
+  sw.querySelector('span').lang=t('en','zh-CN')
+  sw.title=t('切换到英文 / Switch to English','Switch to Chinese / 切换到中文')
+  sw.setAttribute('aria-label',sw.title)
+  showSound();showPause()
+ }
+ sw.onclick=()=>{switchLanguage();relabel();selectReel()}
  function status(loading){
   clearTimeout(timer);waiting=loading;message.hidden=!waiting
   if(loading&&!document.hidden)timer=setTimeout(()=>done(true),intro?9000:15000)
@@ -2078,24 +3563,30 @@ function openReel(intro){
   bar.style.transform='scaleX('+Math.min(1,position/(video.duration||30))+')'
   elapsed.textContent='00:'+pad(Math.floor(position))
  }
- function orient(){
-  if(closed)return
+ function selectReel(){
+  const variant=(viewport.matches?'tall':'wide')+(L.en?'-en':'')
+  if(closed||video?.dataset.reel===variant)return
+  // All four cuts share one timeline. A second switch during a load or seek
+  // must keep the last known time instead of reading the new video's zero.
   if(video&&!changing)position=video.currentTime
   release()
-  const side=viewport.matches?'tall':'wide',embedded=document.getElementById('reel-'+side)
+  const embedded=document.getElementById('reel-'+variant)
   const movie=video=document.createElement('video')
+  movie.dataset.reel=variant
+  movie.lang=document.documentElement.lang
   movie.playsInline=true;movie.disablePictureInPicture=true
   movie.setAttribute('playsinline','')
   movie.setAttribute('webkit-playsinline','')
   movie.muted=muted;movie.defaultMuted=muted;movie.preload='auto'
-  movie.setAttribute('aria-label','午夜娱乐快报')
+  movie.setAttribute('aria-label',t('午夜娱乐快报','Midnight Scoop'))
   const on=(event,fn)=>movie.addEventListener(event,e=>{if(!closed&&movie===video)fn(e)})
   changing=true
   on('loadedmetadata',()=>{
     if(position>0)movie.currentTime=Math.min(position,Math.max(0,movie.duration-.05))
-    changing=false
+    changing=movie.seeking
     if(!wanted)status(false)
   })
+  on('seeked',()=>{changing=false;tick()})
   on('timeupdate',tick)
   on('playing',()=>{status(false);rememberReel()})
   on('waiting',()=>{if(wanted&&!waiting)status(true)})
@@ -2108,11 +3599,17 @@ function openReel(intro){
   if(wanted)status(true)
   try{
    if(embedded){
-    const bin=atob(embedded.textContent),bytes=new Uint8Array(bin.length)
-    for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i)
+    const base64=embedded.textContent
+    let bytes
+    if(Uint8Array.fromBase64)bytes=Uint8Array.fromBase64(base64)
+    else{
+     const bin=atob(base64)
+     bytes=new Uint8Array(bin.length)
+     for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i)
+    }
     url=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}))
    }
-   movie.src=url||'trailer-'+side+'.mp4'
+   movie.src=url||'trailer-'+variant+'.mp4'
    if(wanted&&!document.hidden)start()
    else if(wanted)resumeVisible=true
   }catch{done(true)}
@@ -2132,31 +3629,33 @@ function openReel(intro){
   if(e.key==='Escape'){e.preventDefault();done()}
   if(e.code==='Space'&&!e.repeat&&e.target===box){e.preventDefault();toggle()}
  })
- viewport.addEventListener('change',orient)
+ if(viewport.addEventListener)viewport.addEventListener('change',selectReel)
+ else viewport.addListener?.(selectReel)
  document.addEventListener('visibilitychange',visibility)
  window.addEventListener('pagehide',hide)
- showSound();showPause();orient()
+ relabel();selectReel()
 }
 
 const actions={
+ language:switchLanguage,
  trailer:()=>openReel(false),
  start:resume, home,library,stats,ends:endings,help,close,history,risk,fullscreen,sound:toggleSound,poster,download:()=>A.play('stamp'),
  dismiss:(_,ev)=>{if(ev.target.classList.contains('shade'))close()},
  motion:()=>{data.motion=!data.motion;layout();save();help()},
- goto:id=>data.active?.id===id?resume():data.active?warn('切换事件会结束当前挑战。要进入「'+STORIES[id].name+'」吗？','fresh',id):fresh(id),
- fresh,restart:()=>warn('重开「'+STORIES[g.id].name+'」？本局进度和预算将重置。','replay'),
+ goto:id=>data.active?.id===id?resume():data.active?warn('fresh',id):fresh(id),
+ fresh,restart:()=>warn('replay'),
  replay:()=>fresh(g.id),next:()=>fresh(nextId(g.id)),
  inspect:()=>{A.play('shutter');inspect()},mark:(_,ev,el)=>mark(ev,el),hint:()=>{$('.spot').classList.add('hint');A.play('ping')},play
 }
 document.addEventListener('pointerdown',()=>A.unlock(),{passive:true})
 document.addEventListener('click',ev=>{
  const el=ev.target.closest('[data-a]')
- if(!el||el.disabled||busy)return
+ if(!el||el.disabled||busy||reelOpen)return
  if(modal&&!dialog.contains(el))return
  const k=el.dataset.a
  if(k==='dismiss'&&ev.target!==el)return
  A.unlock()
- if(!['sound','play','hint','mark','trailer'].includes(k))A.play(k==='close'?'close':k==='library'||k==='help'||k==='ends'?'open':'tap')
+ if(!['sound','play','hint','mark','trailer','language'].includes(k))A.play(k==='close'?'close':k==='library'||k==='help'||k==='ends'?'open':'tap')
  actions[k]?.(+el.dataset.v,ev,el)
 })
 document.addEventListener('pointerover',e=>{
